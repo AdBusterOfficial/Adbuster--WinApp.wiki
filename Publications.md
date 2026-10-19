@@ -28,6 +28,12 @@ This publication introduces CEPA Logic and its contextual approach to event anal
 
 **Title:** *AdBuster Project Monograph — Full Edition*
 
+**Author:** D.P-G.
+
+**Date:** 26 September 2026
+
+**Location:** Dublin, Ireland
+
 This technical monograph provides project-level documentation for AdBuster PRO. It complements the CEPA Logic publication by presenting the project from a technical and architectural perspective.
 
 📗 [**Read the AdBuster Technical Monograph (PDF)**](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/docs/pdf/AdBuster_Project_Monograph_Full.pdf)
