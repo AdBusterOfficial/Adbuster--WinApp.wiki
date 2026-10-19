@@ -11,7 +11,7 @@ CEPA Logic is a context-oriented analytical framework focused on interpreting ev
 
 ## 📁 Documentation
 
-### Core Documents
+### ✔ Core Documents
 
 - [[CEPA Definition]]
 - [[CEPA Design Principles]]
@@ -19,18 +19,18 @@ CEPA Logic is a context-oriented analytical framework focused on interpreting ev
 - [[CEPA Processing Flow]]
 - [[CEPA Decision Model]]
 
-### Practical Applications
+### ✔ Practical Applications
 
 - [[CEPA Case Studies]]
 - [[CEPA Use Cases]]
 
-### Research & Development
+### ✔ Research & Development
 
 - [[CEPA Evolution Timeline]]
 - [[Publications]]
 - [[Roadmap]]
 
-### Reference
+### ✔ Reference
 
 - [[Glossary]]
 
@@ -50,7 +50,7 @@ CEPA Logic is a context-oriented analytical framework focused on interpreting ev
 
 ---
 
-## About the Project
+## 🧪 About the Project
 
 CEPA Logic explores how systems can observe, interpret, evaluate, and respond to contextual events while maintaining behavioural stability and avoiding unnecessary reactions.
 
