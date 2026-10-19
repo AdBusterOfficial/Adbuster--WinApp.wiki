@@ -58,7 +58,7 @@ The framework was developed through practical experimentation in real-time audio
 
 ---
 
-## Quick Navigation
+## ⚡ Quick Navigation
 
 Start here:
 
