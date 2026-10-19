@@ -3,13 +3,13 @@
   <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
 </p>
 
-## 📁 Welcome to the official CEPA Logic documentation.
+## 📊 Welcome to the official CEPA Logic documentation.
 
 CEPA Logic is a context-oriented analytical framework focused on interpreting events through context, behavioural patterns, and adaptive decision processes.
 
 ---
 
-## 📊 Documentation
+## 📁 Documentation
 
 ### ✅ Core Documents
 
