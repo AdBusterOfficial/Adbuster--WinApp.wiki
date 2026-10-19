@@ -1,5 +1,9 @@
 # CEPA Logic Wiki
 
+## CEPA Logic
+
+![CEPA Logic — Contextual Event Pattern Analysis](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/CEPA.png?raw=true)
+
 Welcome to the official CEPA Logic documentation.
 
 CEPA Logic is a context-oriented analytical framework focused on interpreting events through context, behavioural patterns, and adaptive decision processes.
