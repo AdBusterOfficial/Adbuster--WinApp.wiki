@@ -20,7 +20,7 @@ It provides access to the first official publication introducing CEPA Logic and 
 
 This publication introduces CEPA Logic and its contextual approach to event analysis. It establishes a reference point for documenting the development of the CEPA framework and its underlying analytical concepts.
 
-📄 **[[Read the First Official CEPA Logic Publication (PDF)](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/docs/pdf/First%20Official%20Publication_DP-G_03_03_2026-Dublin_Ireland.pdf)](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/docs/pdf/First%20Official%20Publication_DP-G_03_03_2026-Dublin_Ireland.pdf)**
+📄 [**Read the First Official CEPA Logic Publication (PDF)**](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/docs/pdf/First%20Official%20Publication_DP-G_03_03_2026-Dublin_Ireland.pdf)
 
 ---
 
@@ -30,7 +30,7 @@ This publication introduces CEPA Logic and its contextual approach to event anal
 
 This technical monograph provides project-level documentation for AdBuster PRO. It complements the CEPA Logic publication by presenting the project from a technical and architectural perspective.
 
-📗 **[[Read the AdBuster Technical Monograph (PDF)](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/docs/pdf/AdBuster_Project_Monograph_Full.pdf)](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/docs/pdf/AdBuster_Project_Monograph_Full.pdf)**
+📗 [**Read the AdBuster Technical Monograph (PDF)**](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/docs/pdf/AdBuster_Project_Monograph_Full.pdf)
 
 ---
 
