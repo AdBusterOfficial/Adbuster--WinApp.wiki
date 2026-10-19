@@ -1,6 +1,5 @@
 # CEPA Logic Wiki
-
-## CEPA Logic
+<br>
 
 ![CEPA Logic — Contextual Event Pattern Analysis](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/CEPA.png?raw=true)
 
