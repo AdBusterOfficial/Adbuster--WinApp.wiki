@@ -187,3 +187,5 @@ CEPA Logic is built upon ten foundational principles:
 10. Domain Independence
 
 Together these principles define the behavioural and contextual foundation of the CEPA Logic framework.
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
