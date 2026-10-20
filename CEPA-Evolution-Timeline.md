@@ -290,13 +290,13 @@ Can the system detect something?
 
 ---
 
-### Phase 8 — CEPA PRO Behaviour Engine
+# Phase 8 — CEPA PRO Behaviour Engine
 
-#### Goal
+### Goal
 
 Explore the implementation of CEPA concepts in a real-time environment.
 
-#### Research Components
+### Research Components
 
 - Contextual interpretation
 - Behavioural stability
@@ -304,7 +304,7 @@ Explore the implementation of CEPA concepts in a real-time environment.
 - Adaptive decision-making
 - Control constraints and fallback strategies
 
-#### Status
+### Status
 
 Experimental implementations and development work explore how CEPA principles can be applied within the AdBuster ecosystem. The scope and maturity of individual mechanisms depend on the relevant software version and verified implementation.
 
