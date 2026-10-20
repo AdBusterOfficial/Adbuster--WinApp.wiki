@@ -1,4 +1,5 @@
 # ☘️ CEPA Logic PRO v13 — Experimental Pattern Analysis
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
 </p>
@@ -7,59 +8,67 @@
 
 CEPA Logic PRO v13 describes an experimental behavioural analysis framework developed within the AdBuster Hybrid Engine research project.
 
-The framework explores how events can be interpreted through patterns of behaviour over time rather than through isolated signal measurements alone.
+The framework explores how events can be interpreted through patterns of behaviour over time, contextual relationships, and signal characteristics rather than through isolated measurements alone.
 
-This document describes eleven behavioural patterns associated with the experimental research model. Their inclusion does not mean that they are all implemented in the publicly downloadable AdBuster PRO application.
+This document describes eleven behavioural patterns associated with the experimental research model. These patterns represent analytical concepts and proposed control strategies. Depending on the mechanism, an individual pattern may be conceptual, under experimentation, or partially implemented in a research branch.
+
+Their inclusion does not confirm that all eleven patterns are implemented, validated, or available in the publicly downloadable AdBuster PRO application.
 
 ## 1. Trend Pattern — Slope Behaviour
 
-A trend is a consistent directional change across multiple audio measurements.
+A trend describes a directional change across multiple audio measurements over time.
 
-The analysis may identify:
+The research model considers:
 
-- Upward trends, where loudness gradually increases.
-- Downward trends, where loudness gradually decreases.
+- **Upward trends:** a gradual increase in measured signal level.
+- **Downward trends:** a gradual decrease in measured signal level.
 
-Trend analysis can help identify developing changes in audio behaviour over time.
+Trend analysis is intended to help distinguish persistent directional changes from temporary fluctuations. Its practical value depends on the measurement method, observation window, and decision rules used in the implementation.
 
 ## 2. Drift Pattern — Slow Deviation
 
 Drift describes a gradual, persistent deviation from an established reference level.
 
-Unlike a sudden spike, drift develops over time. The intended approach is to identify persistent changes and consider gradual corrections when justified by the surrounding context.
+Unlike a sudden spike, drift develops over time. The research approach explores how persistent changes can be distinguished from ordinary variation and whether gradual corrections may be appropriate in the surrounding context.
+
+The reference level, detection criteria, and correction strategy depend on the implementation being evaluated.
 
 ## 3. Spike Pattern — Sudden Impulse
 
-A spike is a rapid change in signal measurements such as RMS, DELTA, or RANGE.
+A spike describes a rapid change in signal measurements, potentially involving RMS, DELTA, or RANGE.
 
-Potential sources include short jingles, transitions, sudden noises, and brief bursts of loud content.
+Possible sources include short jingles, transitions, sudden noises, and brief bursts of loud content.
 
-The research approach aims to distinguish isolated impulses from sustained changes and avoid unnecessary corrective actions.
+The research objective is to distinguish isolated impulses from sustained changes in audio behaviour. A spike alone does not establish the type of content or justify a volume-control action.
+
+Any response depends on additional contextual information and the decision rules under evaluation.
 
 ## 4. Stability Pattern — Background Consistency
 
 The stability pattern describes periods during which signal measurements remain within an established range.
 
-When the signal remains stable and no significant contextual change is detected, the intended behaviour is to avoid unnecessary volume corrections.
+The proposed principle is to avoid unnecessary volume corrections when the signal remains sufficiently stable and there is no relevant contextual evidence supporting an intervention.
 
-This principle aims to reduce oscillation and maintain predictable operation.
+This approach aims to reduce repeated adjustments and support predictable operation. The definition of stability and the conditions for maintaining it depend on the implementation.
 
 ## 5. Deadzone Pattern — Tolerance for Minor Changes
 
-The deadzone represents a range of small variations that do not justify a corrective response.
+The deadzone represents a range of small variations that may not justify a corrective response.
 
-Its intended purposes are to:
+The research objectives include:
 
-- Ignore minor fluctuations.
-- Reduce reactions to measurement jitter.
-- Avoid unnecessary volume adjustments.
-- Maintain stable behaviour during normal audio variation.
+- Ignoring minor fluctuations when appropriate.
+- Reducing reactions to measurement jitter.
+- Avoiding unnecessary volume adjustments.
+- Supporting stable operation during ordinary audio variation.
+
+Deadzone behaviour depends on configured limits, measurement characteristics, and interactions with other decision rules. Its inclusion in the model does not establish that a particular deadzone mechanism is active in the public application.
 
 ## 6. Context Shift Pattern — Behavioural State Change
 
-Context shifting describes transitions between behavioural states that influence how signal changes are interpreted.
+Context shifting describes transitions between behavioural states that may influence how signal changes are interpreted.
 
-The experimental model includes the following states:
+The experimental model considers the following states:
 
 - NORMAL
 - MUSIC
@@ -69,79 +78,90 @@ The experimental model includes the following states:
 - TRANSITION_DOWN
 - RETURN
 
-Different states may apply different decision rules to similar signal measurements.
+These states represent possible categories of content or system behaviour within the research model. Different states may require different decision rules, even when signal measurements are similar.
 
-The actual states and transitions depend on the implementation being evaluated.
+The availability of these states, their transition conditions, and their priorities must be established from the implementation being evaluated.
 
 ## 7. Return Pattern — Recovery to Baseline
 
-The return pattern describes recovery after a temporary change in audio behaviour.
+The return pattern describes the analysis of behaviour following a temporary change in signal level or operating state.
 
-Its intended purpose is to restore stable operation through gradual, limited corrections rather than abrupt or repeated volume adjustments.
+The research objective is to explore how a system might return towards a stable operating condition without abrupt or repeated corrections.
 
-The precise recovery mechanism depends on the implementation being tested.
+Potential considerations include the previous state, the duration of the change, the current signal behaviour, and any active control constraints.
 
-## 8. Human-Like Correction Pattern — Action Timing
+The recovery strategy is a design concept unless a corresponding mechanism has been verified in the relevant implementation.
 
-This pattern describes a control strategy intended to prevent excessive or repetitive volume commands.
+## 8. Correction Timing Pattern — Controlled Action Timing
+
+This pattern explores how the timing and frequency of control actions may be managed to reduce excessive or repetitive volume commands.
 
 Potential mechanisms include:
 
 - Cooldown intervals between commands.
 - Restrictions on repeated identical commands.
-- Limits on actions within a time window.
-- Protection against rapid direction changes.
-- Restrictions on excessive command frequency.
+- Limits on actions within a defined time window.
+- Protection against rapid changes in command direction.
+- Constraints on excessive command frequency.
 
-The objective is to support controlled and predictable behaviour rather than continuous reactions to every signal fluctuation.
+The objective is to investigate controlled, predictable action timing rather than continuous reactions to every signal fluctuation.
+
+These mechanisms are possible implementation strategies, not a claim that all are present or effective in a particular software version.
 
 ## 9. Music Pattern — Dynamic Tolerance
 
-The music pattern describes an approach intended to protect musical dynamics from unnecessary volume corrections.
+The music pattern describes an approach intended to reduce unnecessary volume corrections during music playback.
 
-The proposed behaviour includes greater tolerance for natural variations in loudness and reduced sensitivity to isolated transients when appropriate.
+The research model explores greater tolerance for natural variations in loudness and reduced sensitivity to isolated transients when the available context supports that interpretation.
 
-RMS measurements alone cannot establish that a signal contains music. Any music-related decision depends on the available detection methods and verified implementation.
+RMS, STD, DELTA, and RANGE measurements describe signal characteristics but cannot, by themselves, reliably establish that the content is music.
+
+Music-related decisions therefore depend on the available classification methods, contextual evidence, and the implementation being evaluated.
 
 ## 10. Dialogue Pattern — Speech Protection
 
-The dialogue pattern describes a strategy for reducing unnecessary corrections during spoken content.
+The dialogue pattern describes a strategy intended to reduce unnecessary volume corrections during spoken content.
 
-A dialogue margin may allow natural variations in speech loudness without triggering excessive volume adjustments.
+A proposed dialogue margin could allow natural variations in speech loudness without triggering excessive adjustments.
 
-The intended objective is to preserve comfortable listening levels while maintaining overall volume stability.
+The design objective is to support comfortable listening while maintaining overall volume stability and avoiding unnecessary interference with spoken content.
 
-The effectiveness of this mechanism depends on the detection methods and implementation being evaluated.
+The effectiveness of this approach depends on speech classification, contextual decision rules, and verified implementation results. The description does not imply that speech is always identified correctly or that dialogue protection is guaranteed.
 
 ## 11. Advertisement Pattern — AD Mode
 
-The advertisement pattern describes the intended handling of audio identified as advertising-related content.
+The advertisement pattern describes the intended handling of audio classified or otherwise assessed as potentially advertisement-related content.
 
 Potential inputs include:
 
 - ML-based advertisement classification.
-- Sudden changes in signal measurements.
+- Changes in signal measurements.
 - Sustained loudness behaviour.
 - Contextual evidence accumulated over time.
+- The current behavioural state and applicable control constraints.
 
-The experimental control strategy may include:
+The experimental model explores possible responses such as:
 
-- A volume reduction command.
+- A volume reduction command when justified.
 - Temporary restrictions on volume increases.
 - An advertisement hold interval.
 - Limits on repeated corrective actions.
 
-A spike alone does not establish that an advertisement is present. Advertisement-related decisions should consider the available contextual evidence.
+These are proposed control strategies, not a guarantee that each mechanism is implemented or enabled.
+
+A spike alone does not establish that an advertisement is present. Advertisement-related decisions should consider available contextual evidence, and their reliability must be assessed through testing.
 
 ## Contextual Decision Model
 
 The experimental processing concept can be represented as:
 
-**Context → Pattern Analysis → Decision → IR Command**
+**Contextual Inputs → Pattern Analysis → Decision → Possible IR Command**
 
-Context provides information about the current situation. Pattern analysis evaluates behavioural changes over time. The decision stage determines whether an action may be justified. The final stage may issue an infrared volume-control command.
+Contextual inputs may include signal measurements, ML classifications, temporal behaviour, system state, and control constraints.
 
-This sequence illustrates the research concept and does not guarantee that every stage is implemented in every software release.
+Pattern analysis examines relevant characteristics and relationships over time. The decision stage evaluates whether a response may be justified. If the applicable conditions are met, the system may issue an infrared volume-control command.
+
+This sequence illustrates the research concept. It does not guarantee that every stage is implemented, validated, or executed identically in every software release.
 
 ## Relationship to the Context-Aware Engine
 
@@ -149,21 +169,28 @@ This document focuses on the eleven behavioural patterns associated with the exp
 
 For the broader description of contextual inputs, behavioural states, and the experimental engine architecture, see [[CEPA Context-Aware Engine]].
 
-The two documents complement each other: the Context-Aware Engine page describes the contextual model, while this page describes the behavioural patterns.
+The two documents complement each other: the Context-Aware Engine page describes the contextual model, while this page describes the behavioural patterns considered within that model.
+
+Neither document should be interpreted as proof that every described concept corresponds to a separate software module or a fully operational feature.
 
 ## Implementation Status
 
-The patterns described here belong to an experimental research framework. Individual mechanisms may be conceptual, partially implemented, or tested in research and development branches.
+The eleven patterns belong to an experimental research framework. Their implementation status may differ: some may be conceptual design elements, others may have been explored experimentally, and some may be partially implemented in research or development branches.
 
-Their inclusion in this document must not be interpreted as confirmation that they are available in the publicly downloadable AdBuster PRO application.
+The presence of a pattern in this document does not confirm that it is implemented, validated, or available in the publicly downloadable AdBuster PRO application.
 
-Implementation claims should be based on the relevant source code, software version, and verified test results.
+Claims about implementation should be based on the relevant source code, the specific software version, and documented test results. Claims about effectiveness should additionally be supported by appropriate evaluation.
 
 ## Summary
 
 CEPA Logic PRO v13 explores eleven behavioural patterns covering trends, drift, spikes, stability, deadzones, context shifts, recovery, correction timing, music, dialogue, and advertisement handling.
 
-The central research principle is to interpret events in context and determine when a response is justified rather than reacting automatically to every isolated change in loudness.
+The central research principle is to interpret events in context and evaluate when a response may be justified rather than reacting automatically to every isolated change in loudness.
+
+The framework explores how contextual information, behavioural patterns, and control constraints may contribute to more stable decision-making. These are research objectives, not guarantees of predictive capability, human-like behaviour, or reliable content understanding.
 
 This document describes the experimental framework and its intended behaviour, not a guarantee that all eleven patterns are implemented in the public application.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/footer.png" alt="AdBuster Footer" width="100%">
+</p>
