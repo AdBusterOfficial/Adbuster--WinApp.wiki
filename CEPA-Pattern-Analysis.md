@@ -163,3 +163,5 @@ Its eleven described patterns cover trends, drift, spikes, stability, deadzones,
 The central research principle is to evaluate events in context and determine when a response is justified, rather than reacting automatically to every isolated signal change.
 
 This document describes the research framework, not a guarantee of functionality in the publicly downloadable AdBuster PRO application. Implementation claims should be based on the relevant source code, software version, and verified test results.
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
