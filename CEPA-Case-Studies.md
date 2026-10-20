@@ -39,6 +39,25 @@ The examples describe analytical principles and possible decision paths. Individ
 
 ---
 
+## Implementation Status
+
+This page describes illustrative scenarios and the intended analytical principles of CEPA Logic.
+
+The case studies are not, by themselves, evidence of completed implementation, measured performance, or successful experimental validation.
+
+Individual mechanisms described here may be:
+
+- **Conceptual** — describing a design principle or intended behaviour.
+- **Experimental** — explored in research or laboratory development.
+- **Partially implemented** — present in some form, but not necessarily complete or fully validated.
+- **Implemented and verified** — confirmed in a specific software version through relevant code inspection or testing.
+
+The implementation status of each mechanism must be assessed separately. Descriptions of possible decisions, volume adjustments, contextual history, pattern comparison, or non-reaction should not be interpreted as confirmation that these capabilities are available in every version of AdBuster PRO.
+
+**Scope:** This page documents the CEPA Logic analytical framework and illustrative use scenarios. It does not serve as a feature list for the publicly downloadable application.
+
+---
+
 # Case Study 1
 
 ## Advertisement Loudness Transition
