@@ -604,3 +604,5 @@ These examples describe the analytical approach of CEPA Logic; they do not estab
 The central principle remains:
 
 **Context should inform the decision before the system acts.**
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
