@@ -5,7 +5,9 @@
 
 ## ☘️ Welcome to the official CEPA Logic documentation.
 
-CEPA Logic is a context-oriented analytical framework focused on interpreting events through context, behavioural patterns, and adaptive decision processes.
+CEPA Logic (Contextual Event Pattern Analysis) is a context-oriented analytical framework focused on interpreting events through contextual relationships, behavioural patterns, temporal dependencies, and decision processes.
+
+The framework explores how systems can evaluate events in context, distinguish meaningful behavioural changes from isolated fluctuations, and determine when a response is justified.
 
 ---
 
