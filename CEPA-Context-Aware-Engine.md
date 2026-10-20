@@ -202,6 +202,4 @@ Within this approach, ML provides classification input, signal measurements desc
 
 This page documents the experimental architecture and its intended behaviour. It does not guarantee that every listed mechanism is implemented in the public AdBuster PRO application.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/footer.png" alt="AdBuster Footer" width="100%">
-</p>
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
