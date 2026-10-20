@@ -357,3 +357,5 @@ The CEPA Processing Flow follows a simple principle:
 > Understanding emerges through context, relationships, patterns, behavior, and interpretation.
 
 The goal of CEPA Logic is therefore not rapid reaction, but context-aware understanding that enables stable and meaningful decisions.
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
