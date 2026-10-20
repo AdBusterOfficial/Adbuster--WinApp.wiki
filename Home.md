@@ -1,11 +1,12 @@
 # 🌍 CEPA Logic Wiki
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
 </p>
 
-## ☘️ Welcome to the official CEPA Logic documentation.
+## ☘️ Welcome to the Official CEPA Logic Documentation
 
-CEPA Logic (Contextual Event Pattern Analysis) is a context-oriented analytical framework focused on interpreting events through contextual relationships, behavioural patterns, temporal dependencies, and decision processes.
+CEPA Logic (Contextual Event Pattern Analysis) is a context-oriented analytical framework focused on interpreting events through context, behavioural patterns, temporal relationships, and adaptive decision processes.
 
 The framework explores how systems can evaluate events in context, distinguish meaningful behavioural changes from isolated fluctuations, and determine when a response is justified.
 
@@ -29,17 +30,18 @@ The framework explores how systems can evaluate events in context, distinguish m
 - [[CEPA Case Studies]]
 - [[CEPA Use Cases]]
 
-### 📝 Research & Development
+### 🧪 Research & Development
 
+- [[CEPA Logic PRO v13 — Experimental Pattern Analysis]]
 - [[CEPA Evolution Timeline]]
 - [[Publications]]
 - [[Roadmap]]
 
-### 📝 License
+### 📄 License
 
 - [[CEPA Logic License]]
 
-### 📝 Reference
+### 📖 Reference
 
 - [[Glossary]]
 
@@ -47,7 +49,7 @@ The framework explores how systems can evaluate events in context, distinguish m
 
 ## 🏗 Current Status
 
-✔ Framework definition completed
+✔ Framework definition documented
 
 ✔ Methodology established
 
@@ -57,6 +59,10 @@ The framework explores how systems can evaluate events in context, distinguish m
 
 🚧 Additional case studies in development
 
+🚧 Experimental behavioural mechanisms under research and development
+
+The status of individual mechanisms depends on the relevant implementation and software version. Experimental research should not be interpreted as confirmation that every described mechanism is available in the publicly downloadable AdBuster PRO application.
+
 ---
 
 ## 🧪 About the Project
@@ -64,6 +70,20 @@ The framework explores how systems can evaluate events in context, distinguish m
 CEPA Logic explores how systems can observe, interpret, evaluate, and respond to contextual events while maintaining behavioural stability and avoiding unnecessary reactions.
 
 The framework was developed through practical experimentation in real-time audio analysis and adaptive behavioural systems.
+
+The AdBuster project provides a practical application context for this research. Experimental development branches may contain mechanisms and configurations that are not included in the publicly available application.
+
+---
+
+## 🔬 CEPA Logic PRO v13 — Experimental Research
+
+CEPA Logic PRO v13 describes an experimental behavioural analysis engine associated with the AdBuster Hybrid Engine research project.
+
+Its research framework covers eleven behavioural patterns involving trends, drift, spikes, stability, deadzones, context shifts, recovery behaviour, correction timing, music, dialogue, and advertisement handling.
+
+These patterns describe the experimental framework and its intended behaviour. Their implementation may vary, and they must not be presented as verified features of the public application without confirmation against the relevant source code and software version.
+
+For the detailed description, see [[CEPA Logic PRO v13 — Experimental Pattern Analysis]].
 
 ---
 
@@ -79,4 +99,20 @@ Then continue with:
 
 ➡ [[CEPA Logic Methodology]]
 
+➡ [[CEPA Pattern Analysis]]
+
 ➡ [[CEPA Case Studies]]
+
+For experimental research:
+
+➡ [[CEPA Logic PRO v13 — Experimental Pattern Analysis]]
+
+---
+
+## 📝 Documentation Scope
+
+This Wiki documents the CEPA Logic framework, its principles, methodology, research directions, and related applications.
+
+Conceptual descriptions, laboratory experiments, and development-branch implementations must be distinguished from features verified in publicly released software.
+
+All implementation claims should reflect the relevant source code, software version, and verified test results.
