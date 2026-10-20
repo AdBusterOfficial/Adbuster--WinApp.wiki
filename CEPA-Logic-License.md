@@ -93,6 +93,10 @@ Non-public aspects of CEPA Logic may qualify as trade secrets under applicable l
 AdBuster Development Team — Dublin, Ireland — D.P‑G  
 [Contact the team](https://sites.google.com/view/adbuster-winapp/contact) 
 
+<br>
+
+---
+
 [← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
 
 
