@@ -1,9 +1,10 @@
 # ☘️ CEPA Logic Case Studies
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
 </p>
 
-## Real-World Examples of Contextual Event Pattern Analysis
+## Illustrative Examples of Contextual Event Pattern Analysis
 
 **Author:** D.P-G  
 **Project:** CEPA Logic  
@@ -14,7 +15,7 @@
 
 ## Introduction
 
-The following case studies demonstrate how CEPA Logic evaluates events through context rather than reacting to isolated signals.
+The following case studies illustrate how CEPA Logic is designed to evaluate events through context rather than reacting to isolated signals.
 
 Each example follows the same analytical structure:
 
@@ -27,10 +28,14 @@ Pattern Analysis
       ↓
 Decision
       ↓
-Outcome
+Potential Outcome
 ```
 
-The purpose of these case studies is to illustrate practical decision-making within the CEPA framework.
+The purpose of these case studies is to illustrate contextual decision-making within the CEPA framework.
+
+These are illustrative scenarios showing how CEPA Logic is intended to evaluate contextual events. Unless explicitly identified as verified experiments, the described decisions and outcomes should not be interpreted as measured results or proof of implementation.
+
+The examples describe analytical principles and possible decision paths. Individual mechanisms may be conceptual, experimental, partially implemented, or dependent on the software version.
 
 ---
 
@@ -40,27 +45,27 @@ The purpose of these case studies is to illustrate practical decision-making wit
 
 ### Observation
 
-A television program is playing at a stable dialogue level.
+A television programme is playing at a relatively stable dialogue level.
 
 At time 00:09:
 
 - Loudness begins increasing
-- Dynamics become compressed
-- Multiple short spikes appear
-- Overall level continues rising
+- Dynamics appear more compressed
+- Multiple short spikes occur
+- The overall level continues rising
 
 ### Context
 
 Previous 5 seconds:
 
-- Stable dialogue
-- Low variance
-- No drift
+- Relatively stable dialogue
+- Low signal variation
+- No significant upward drift
 
 Current conditions:
 
 - Rapid loudness increase
-- Compressed audio structure
+- Changes in audio dynamics
 - Repeated amplitude spikes
 
 ### Pattern Analysis
@@ -75,21 +80,21 @@ Compressed Dynamics
 Repeated Spikes
 ```
 
-Pattern matches previously observed advertisement characteristics.
+The observed pattern is consistent with characteristics that may be associated with advertisements. However, these characteristics alone do not establish that an advertisement is present.
 
 ### Decision
 
 ```text
-Meaningful Event = TRUE
-ML Confirmation = HIGH
-Action = VOL_DOWN
+Contextual Evaluation = REQUIRED
+ML Confirmation = DEPENDS ON CLASSIFIER OUTPUT
+Possible Action = VOL_DOWN
 ```
 
 ### Outcome
 
-Audio returns to a comfortable listening level.
+If the available contextual evidence supports an advertisement-related interpretation and the relevant control conditions are satisfied, a volume reduction may be considered.
 
-False triggering is avoided because the decision is based on multiple contextual indicators rather than a single loud event.
+The intended approach is to reduce unnecessary reactions by considering multiple contextual indicators rather than a single loud event.
 
 ---
 
@@ -101,9 +106,9 @@ False triggering is avoided because the decision is based on multiple contextual
 
 A sudden explosion occurs during an action movie.
 
-Audio level increases sharply.
+The audio level increases sharply.
 
-Signal duration:
+Illustrative signal duration:
 
 ```text
 0.6 seconds
@@ -115,9 +120,9 @@ Before the event:
 
 - Action sequence active
 - Rapid scene changes
-- Naturally high dynamics
+- Naturally high dynamics are plausible within the current programme
 
-No long-term loudness increase detected.
+No sustained long-term loudness increase has been established.
 
 ### Pattern Analysis
 
@@ -127,24 +132,24 @@ Single Spike
 Immediate Recovery
 ```
 
-No drift.
+No sustained drift has been established.
 
-No repetition.
+No recurring pattern has been confirmed.
 
-No supporting advertisement indicators.
+No additional advertisement-related evidence has been established.
 
 ### Decision
 
 ```text
-Meaningful Event = FALSE
-Action = PASS
+Advertisement Interpretation = NOT ESTABLISHED
+Illustrative Action = PASS
 ```
 
 ### Outcome
 
-No action is taken.
+The illustrative decision is to take no action in response to the isolated event.
 
-Natural movie dynamics remain intact.
+This scenario represents the principle of preserving natural programme dynamics rather than treating every sudden increase in loudness as a reason to adjust the volume.
 
 ---
 
@@ -154,17 +159,17 @@ Natural movie dynamics remain intact.
 
 ### Observation
 
-Audio level gradually increases over several minutes.
+The audio level gradually increases over several minutes.
 
-No individual spike exceeds the reaction threshold.
+No individual spike exceeds the assumed reaction threshold.
 
 ### Context
 
-Historical behaviour shows:
+The observation history indicates a possible combination of:
 
-- Slow upward trend
-- Increasing average loudness
-- Repeated positive drift
+- A slow upward trend
+- An increasing average signal level
+- Repeated positive drift over time
 
 ### Pattern Analysis
 
@@ -175,21 +180,23 @@ Long Duration
       +
 Repeated Trend
       =
-Drift Behaviour
+Possible Drift Behaviour
 ```
+
+The pattern suggests a sustained change rather than a single isolated event.
 
 ### Decision
 
 ```text
-Meaningful Event = TRUE
-Action = VOL_DOWN
+Drift Evaluation = REQUIRED
+Possible Action = VOL_DOWN
 ```
 
 ### Outcome
 
-Volume is corrected before becoming uncomfortable.
+If the drift is confirmed by the relevant decision rules, a volume reduction may be considered before the level becomes uncomfortable.
 
-User intervention is not required.
+The actual result depends on the implemented drift detection, control logic, and operating conditions.
 
 ---
 
@@ -203,13 +210,13 @@ Music begins immediately after dialogue.
 
 Signal energy increases significantly.
 
-Spectral activity also changes.
+Other audio characteristics may also change.
 
 ### Context
 
-Music classification active.
+A music-related classification may be available.
 
-Historical profile matches previously identified music behaviour.
+The observed behaviour may be consistent with the dynamic changes expected in a musical segment.
 
 ### Pattern Analysis
 
@@ -219,20 +226,20 @@ High Energy
 Advertisement
 ```
 
-Context contradicts advertisement interpretation.
+Music-related context may provide an alternative interpretation of the increased signal level.
 
 ### Decision
 
 ```text
-Meaningful Advertisement Event = FALSE
-Action = PASS
+Advertisement Interpretation = NOT AUTOMATICALLY JUSTIFIED
+Illustrative Action = PASS
 ```
 
 ### Outcome
 
-Music playback remains natural.
+The intended behaviour is to avoid interpreting increased musical energy as an advertisement solely because of signal strength.
 
-False advertisement detection is avoided.
+The scenario illustrates the importance of evaluating audio context alongside signal measurements.
 
 ---
 
@@ -246,30 +253,35 @@ Several volume changes occur within a short period.
 
 ### Context
 
-Manual mode is active.
+For this illustrative scenario:
 
-User interaction confirmed.
+- Manual control mode is assumed to be active
+- User interaction is assumed to have been detected or confirmed
 
 ### Pattern Analysis
 
 ```text
 User-Controlled Adjustment
+          ↓
+Manual Control Context
+          ↓
+Avoid Conflicting Automatic Action
 ```
 
-System intervention is unnecessary.
+The source of the volume changes matters when determining whether an automatic response is appropriate.
 
 ### Decision
 
 ```text
-Automatic Control = SUSPENDED
-Action = PASS
+Manual Control = PRIORITY
+Automatic Action = SUSPENDED, IF SUPPORTED
 ```
 
 ### Outcome
 
-User retains full control.
+The intended behaviour is to respect manual control when that mode is supported and active.
 
-CEPA does not interfere with manual decisions.
+The exact response depends on the implementation of manual-control detection and the rules governing automatic operation.
 
 ---
 
@@ -283,37 +295,42 @@ A short sequence partially resembles advertisement behaviour.
 
 Observed indicators:
 
-- Louder audio
-- Compressed dynamics
+- Increased loudness
+- Changes consistent with compressed dynamics
 
 ### Context
 
-Missing indicators:
+Additional supporting evidence is missing or inconclusive:
 
-- No sustained drift
-- No repetition
-- No contextual confirmation
+- No sustained drift has been established
+- No recurring pattern has been confirmed
+- Contextual evidence remains insufficient
 
 ### Pattern Analysis
 
 ```text
-Pattern Incomplete
-Context Confidence = LOW
-Historical Similarity = LOW
+Partial Pattern
+      +
+Insufficient Context
+      +
+Unconfirmed Historical Similarity
 ```
+
+The observed features may be compatible with an advertisement, but they do not establish that interpretation.
 
 ### Decision
 
 ```text
-Meaningful Event = FALSE
-Action = PASS
+Advertisement Interpretation = UNCONFIRMED
+Illustrative Decision = PASS
+Continue Observation = YES
 ```
 
 ### Outcome
 
-False positive successfully rejected.
+The illustrative decision is to reject the incomplete interpretation and continue observation.
 
-No unnecessary volume adjustment occurs.
+This scenario demonstrates how contextual evaluation may help reduce unnecessary volume adjustments. It does not establish a measured false-positive rejection rate.
 
 ---
 
@@ -323,40 +340,40 @@ No unnecessary volume adjustment occurs.
 
 ### Observation
 
-A loud musical transition produces higher amplitude than many advertisements.
+A loud musical transition produces a higher signal amplitude than many ordinary programme segments.
 
 ### Context
 
-Music mode already active.
+For this illustrative scenario, the available context indicates:
 
-Historical context confirms:
-
-- Music programme
-- Expected transitions
-- Similar behaviour repeatedly observed
+- A music-related segment
+- Expected musical transitions
+- Behaviour consistent with the surrounding programme
 
 ### Pattern Analysis
 
 ```text
 Strong Signal
       +
-Valid Music Context
+Relevant Music Context
       =
-Natural Behaviour
+Alternative Interpretation
 ```
+
+Signal magnitude is considered alongside the context in which the event occurs.
 
 ### Decision
 
 ```text
-Meaningful Advertisement Event = FALSE
-Action = PASS
+Advertisement Interpretation = NOT ESTABLISHED
+Illustrative Action = PASS
 ```
 
 ### Outcome
 
-CEPA prioritizes context over raw signal magnitude.
+The scenario illustrates the principle of evaluating context alongside raw signal magnitude.
 
-No false intervention occurs.
+A strong signal does not automatically justify an advertisement-related interpretation or a volume adjustment.
 
 ---
 
@@ -366,38 +383,43 @@ No false intervention occurs.
 
 ### Observation
 
-The same advertisement sequence appears multiple times during a broadcast.
+A similar advertisement sequence appears multiple times during a broadcast.
 
 ### Context
 
-Previous occurrences stored within contextual history.
+Previous observations may be available within the system's contextual history, if such history is implemented and enabled.
 
-Known characteristics:
+Potentially relevant characteristics include:
 
 - Timing structure
-- Loudness pattern
-- Repeated compression profile
+- Loudness behaviour
+- Repeated changes in audio dynamics
 
 ### Pattern Analysis
 
 ```text
 Current Pattern
       ≈
-Known Pattern
+Previously Observed Pattern
 ```
 
-Confidence increases due to historical consistency.
+Similarity between the current event and previous observations may provide additional contextual evidence.
+
+Similarity alone, however, does not prove that the events have the same source or meaning.
 
 ### Decision
 
 ```text
-Pattern Confidence = HIGH
-Action = VOL_DOWN
+Pattern Comparison = POSSIBLE
+Contextual Confirmation = REQUIRED
+Possible Action = VOL_DOWN
 ```
 
 ### Outcome
 
-Reaction occurs faster and with greater certainty.
+If the system supports historical pattern comparison and the available evidence meets its decision criteria, a response may become more consistent across repeated occurrences.
+
+Any improvement in reaction speed or decision reliability would need to be established through testing. This scenario does not claim that such an improvement has already been measured.
 
 ---
 
@@ -407,7 +429,7 @@ Reaction occurs faster and with greater certainty.
 
 ### Observation
 
-Multiple signals appear simultaneously:
+Multiple audio characteristics occur simultaneously:
 
 - Music
 - Speech
@@ -415,9 +437,9 @@ Multiple signals appear simultaneously:
 
 ### Context
 
-Signal conflict detected.
+The available contextual evidence may be conflicting.
 
-Classification confidence remains unstable.
+Classification results, where available, may remain ambiguous or unstable.
 
 ### Pattern Analysis
 
@@ -425,20 +447,24 @@ Classification confidence remains unstable.
 Mixed Context
       +
 Ambiguous Structure
+      ↓
+Insufficient Evidence
 ```
+
+A single interpretation may not adequately explain all the observed characteristics.
 
 ### Decision
 
 ```text
-WAIT
-Continue Observation
+Decision = WAIT, IF SUPPORTED
+Continue Observation = YES
 ```
 
 ### Outcome
 
-CEPA delays reaction until sufficient evidence emerges.
+The illustrative decision is to delay action while the available evidence remains ambiguous.
 
-Premature action is avoided.
+This represents a conservative decision principle: avoid making an automatic adjustment when the current observations do not sufficiently support it.
 
 ---
 
@@ -452,11 +478,13 @@ An unusual behaviour appears briefly.
 
 ### Context
 
-Insufficient supporting evidence.
+The available evidence is insufficient to establish a meaningful event.
 
-Pattern remains incomplete.
+Potential indicators include:
 
-Historical similarity is low.
+- An incomplete pattern
+- Limited supporting context
+- Low similarity to previously observed behaviour
 
 ### Pattern Analysis
 
@@ -464,26 +492,30 @@ Historical similarity is low.
 Observation Exists
       +
 Pattern Incomplete
+      +
+Insufficient Supporting Evidence
 ```
+
+An unusual observation does not necessarily require an immediate response.
 
 ### Decision
 
 ```text
-No Action
-Continue Observation
+Automatic Action = NOT JUSTIFIED BY CURRENT EVIDENCE
+Continue Observation = YES
 ```
 
 ### Outcome
 
-CEPA deliberately avoids reacting.
+The illustrative decision is to take no immediate action.
 
-Additional information is collected before any decision is made.
+Further observations may be considered before deciding whether a response is appropriate. This describes an intended decision principle, not a claim that every version of CEPA implements a specific waiting mechanism.
 
 ---
 
 ## Key Principle
 
-Traditional systems often follow:
+A simple reactive approach may follow:
 
 ```text
 Event
@@ -491,7 +523,7 @@ Event
 Reaction
 ```
 
-CEPA Logic follows:
+The CEPA Logic framework is designed around a broader analytical sequence:
 
 ```text
 Event
@@ -507,9 +539,9 @@ Decision
 Action / No Action
 ```
 
-The primary goal of CEPA Logic is not rapid reaction.
+The primary goal is not simply to react quickly.
 
-The primary goal is correct reaction.
+It is to evaluate whether a reaction is justified by the available contextual evidence.
 
 ---
 
@@ -520,29 +552,36 @@ A signal may be loud.
 A signal may be unusual.
 A signal may be unexpected.
 
-None of these alone guarantee meaning.
+None of these alone guarantees meaning.
 
-Meaning emerges from context.
-Meaningful patterns emerge from relationships.
-Correct actions emerge from interpretation.
+Meaning depends on context.
+Patterns emerge from relationships between observations.
+Decisions depend on interpretation.
+An appropriate response may be action or non-reaction.
 ```
 
 ---
 
 ## Conclusion
 
-These case studies demonstrate how CEPA Logic transforms isolated observations into contextual understanding.
+These case studies illustrate how CEPA Logic is designed to evaluate isolated observations within their broader context.
 
-Rather than reacting directly to signals, CEPA evaluates:
+Rather than treating every signal change as an independent reason to act, the framework considers questions such as:
 
 ```text
 What happened?
-Why did it happen?
-What caused it?
-Does context support it?
-Is action necessary?
+What was happening before the event?
+What changed?
+Which patterns may be relevant?
+Does the context support an interpretation?
+Is an action justified?
+Would non-reaction be more appropriate?
 ```
 
-Only after these questions have been evaluated does CEPA decide whether action should be taken.
+The answers to these questions form the intended basis for contextual evaluation and decision-making.
 
-This context-first approach is one of the fundamental principles of CEPA Logic.
+These examples describe the analytical approach of CEPA Logic; they do not establish that every mechanism is implemented, experimentally validated, or available in the publicly downloadable version of AdBuster PRO.
+
+The central principle remains:
+
+**Context should inform the decision before the system acts.**
