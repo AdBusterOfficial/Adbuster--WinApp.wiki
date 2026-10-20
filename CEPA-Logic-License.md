@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
 </p>
 
-# ☘️ **CEPA Logic — Proprietary License & Trade Secret Agreement**  
+# **CEPA Logic — Proprietary License & Trade Secret Agreement**  
 ## **© 2026 DP‑G / AdBuster Development Team — All Rights Reserved.**
 
 CEPA Logic (Contextual Event Pattern Analysis Logic) is proprietary. Its non-public implementation and materials are confidential and may constitute trade secrets. Publicly available materials are not confidential solely because they relate to CEPA Logic. By accessing, viewing, or using CEPA Logic or related materials, you agree to the following terms.
