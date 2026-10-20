@@ -110,3 +110,5 @@ This glossary defines the key technical terms, analytical concepts, and system c
 ---
 
 *Note: CEPA Logic, NO SPIKE Mode, Dialogue Protection, and other project-specific terms describe concepts or objectives within the AdBuster PRO project. Their precise implementation and behaviour depend on the relevant software version and configuration.*
+
+---
