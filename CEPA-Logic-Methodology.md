@@ -355,3 +355,5 @@ This distinction separates contextual interpretation from traditional event dete
 CEPA Logic Methodology is a structured process for transforming observations into context-aware understanding through context collection, event recognition, relationship analysis, pattern evaluation, behavior interpretation, and adaptive decision-making.
 
 Its primary objective is not reaction, but understanding.
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
