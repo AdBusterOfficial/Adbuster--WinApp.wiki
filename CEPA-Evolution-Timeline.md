@@ -290,7 +290,8 @@ Can the system detect something?
 
 ---
 
-# Phase 8 — CEPA PRO Behaviour Engine
+# Phase 8 
+## CEPA PRO Behaviour Engine
 
 ### Goal
 
@@ -364,7 +365,7 @@ This realization became one of the foundations of CEPA Logic.
 
 ---
 
-## Conclusion
+# Conclusion
 
 CEPA Logic represents the result of a gradual evolution from traditional signal-processing techniques toward context-driven behavioural analysis.
 
