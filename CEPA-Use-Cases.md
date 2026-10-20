@@ -179,3 +179,5 @@ This page will evolve as the framework develops and additional implementations, 
 *Author: D.P-G. | Dublin, Ireland*
 
 *Status: Research and development*
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
