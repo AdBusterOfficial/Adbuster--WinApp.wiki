@@ -14,11 +14,11 @@ CEPA Logic is a context-oriented analytical framework focused on interpreting ev
 ### 📝 Core Documents
 
 - [[CEPA Definition]]
+- [[CEPA Foundations]]
 - [[CEPA Design Principles]]
 - [[CEPA Logic Methodology]]
 - [[CEPA Processing Flow]]
 - [[CEPA Decision Model]]
-- [[CEPA Foundations]]
 
 ### 📝 Practical Applications
 
