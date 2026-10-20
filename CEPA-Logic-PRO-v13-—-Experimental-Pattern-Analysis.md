@@ -192,7 +192,3 @@ The central research principle is to interpret events in context and evaluate wh
 The framework explores how contextual information, behavioural patterns, and control constraints may contribute to more stable decision-making. These are research objectives, not guarantees of predictive capability, human-like behaviour, or reliable content understanding.
 
 This document describes the experimental framework and its intended behaviour, not a guarantee that all eleven patterns are implemented in the public application.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/footer.png" alt="AdBuster Footer" width="100%">
-</p>
