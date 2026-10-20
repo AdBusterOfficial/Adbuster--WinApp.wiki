@@ -220,3 +220,5 @@ AdBuster PRO provides a practical environment for continued development and expe
 *Project: AdBuster PRO — CEPA Logic*
 
 *Author: D.P-G. | Dublin, Ireland*
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
