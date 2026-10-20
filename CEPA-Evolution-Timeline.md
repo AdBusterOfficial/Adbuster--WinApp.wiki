@@ -27,14 +27,14 @@ The development process moved through multiple stages, each revealing limitation
 
 ---
 
-## Phase 1
-### Basic RMS Detection
+# Phase 1
+## Basic RMS Detection
 
-#### Goal
+### Goal
 
 Detect loud advertisements.
 
-#### Method
+### Method
 
 ```text
 RMS
@@ -44,20 +44,20 @@ Fixed Threshold
 Action
 ```
 
-#### Advantages
+### Advantages
 
 - simple,
 - fast,
 - computationally efficient.
 
-#### Problems
+### Problems
 
 - reacted to loud movie scenes,
 - reacted to music,
 - generated false positives,
 - lacked contextual awareness.
 
-#### Result
+### Result
 
 ```text
 Detection possible
@@ -66,14 +66,14 @@ Understanding impossible
 
 ---
 
-## Phase 2
-### Feature-Based Analysis
+# Phase 2
+## Feature-Based Analysis
 
-#### Goal
+### Goal
 
 Improve discrimination between advertisements and normal content.
 
-#### Method
+### Method
 
 Additional characteristics:
 
@@ -85,18 +85,18 @@ RANGE
 Dynamics
 ```
 
-#### Advantages
+### Advantages
 
 - more accurate than RMS alone,
 - richer signal representation.
 
-#### Problems
+### Problems
 
 - still focused on isolated measurements,
 - context remained unavailable,
 - difficult edge cases persisted.
 
-#### Result
+### Result
 
 ```text
 More information
@@ -105,14 +105,14 @@ Still limited understanding
 
 ---
 
-## Phase 3
-### Machine Learning Integration
+# Phase 3
+## Machine Learning Integration
 
-#### Goal
+### Goal
 
 Learn behavioural differences automatically.
 
-#### Method
+### Method
 
 Train models using extracted audio features.
 
@@ -124,19 +124,19 @@ ML Model
 Advertisement Probability
 ```
 
-#### Advantages
+### Advantages
 
 - improved classification quality,
 - adaptive behaviour,
 - reduced manual tuning.
 
-#### Problems
+### Problems
 
 - classification alone did not explain behaviour,
 - predictions could still be uncertain,
 - lacked reasoning capability.
 
-#### Result
+### Result
 
 ```text
 Prediction achieved
@@ -145,14 +145,14 @@ Interpretation missing
 
 ---
 
-## Phase 4
-### Context Filters
+# Phase 4
+## Context Filters
 
-#### Goal
+### Goal
 
 Reduce false reactions.
 
-#### Method
+### Method
 
 Introduce contextual restrictions:
 
@@ -163,17 +163,17 @@ Safety Limits
 Reaction Delays
 ```
 
-#### Advantages
+### Advantages
 
 - improved stability,
 - fewer false actions.
 
-#### Problems
+### Problems
 
 - context remained fragmented,
 - no unified behavioural model.
 
-#### Result
+### Result
 
 ```text
 More reliable decisions
@@ -182,14 +182,14 @@ Incomplete reasoning
 
 ---
 
-## Phase 5
-### Behaviour Analysis
+# Phase 5
+## Behaviour Analysis
 
-#### Goal
+### Goal
 
 Understand behaviour instead of signals.
 
-#### Shift
+### Shift
 
 Focus moved from:
 
@@ -216,16 +216,16 @@ What is happening?
 Why is it happening?
 ```
 
-#### Result
+### Result
 
 First behavioural concepts emerged.
 
 ---
 
-## Phase 6
-### Contextual Event Analysis
+# Phase 6
+## Contextual Event Analysis
 
-#### New Observation
+### New Observation
 
 Events rarely exist in isolation.
 
@@ -237,7 +237,7 @@ Meaning depends on:
 - timing,
 - relationships.
 
-#### New Focus
+### New Focus
 
 ```text
 Event
@@ -253,10 +253,10 @@ This became the conceptual foundation of CEPA.
 
 ---
 
-## Phase 7
-### Birth of CEPA Logic
+# Phase 7
+## Birth of CEPA Logic
 
-#### Core Idea
+### Core Idea
 
 A meaningful event cannot be determined solely by signal properties.
 
@@ -274,7 +274,7 @@ Interpretation
 Decision
 ```
 
-### Key Change
+## Key Change
 
 The question became:
 
@@ -290,14 +290,14 @@ Can the system detect something?
 
 ---
 
-## Phase 8 
-### CEPA PRO Behaviour Engine
+# Phase 8 
+## CEPA PRO Behaviour Engine
 
-#### Goal
+### Goal
 
 Explore the implementation of CEPA concepts in a real-time environment.
 
-#### Research Components
+### Research Components
 
 - Contextual interpretation
 - Behavioural stability
@@ -305,7 +305,7 @@ Explore the implementation of CEPA concepts in a real-time environment.
 - Adaptive decision-making
 - Control constraints and fallback strategies
 
-#### Status
+### Status
 
 Experimental implementations and development work explore how CEPA principles can be applied within the AdBuster ecosystem. The scope and maturity of individual mechanisms depend on the relevant software version and verified implementation.
 
