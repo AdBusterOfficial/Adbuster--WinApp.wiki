@@ -290,37 +290,23 @@ Can the system detect something?
 
 ---
 
-# Phase 8
-## CEPA PRO Behaviour Engine
+### Phase 8 — CEPA PRO Behaviour Engine
 
-### Goal
+#### Goal
 
-Implement CEPA concepts in a real-time environment.
+Explore the implementation of CEPA concepts in a real-time environment.
 
-### Components
+#### Research Components
 
-```text
-Context Detection
-↓
-CEPA FIRST
-↓
-Anti-Drift
-↓
-Threshold Adaptation
-↓
-Fallback Logic
-```
+- Contextual interpretation
+- Behavioural stability
+- Event relationships
+- Adaptive decision-making
+- Control constraints and fallback strategies
 
-### Characteristics
+#### Status
 
-- behaviour-driven,
-- context-aware,
-- stability-oriented,
-- real-time operation.
-
-### Result
-
-Practical implementation of CEPA principles inside the AdBuster ecosystem.
+Experimental implementations and development work explore how CEPA principles can be applied within the AdBuster ecosystem. The scope and maturity of individual mechanisms depend on the relevant software version and verified implementation.
 
 ---
 
@@ -332,9 +318,9 @@ Current CEPA development focuses on:
 - behavioural stability,
 - event relationships,
 - adaptive decision-making,
-- human-like reaction logic.
+- controlled response timing.
 
-The objective is not merely signal processing but contextual understanding.
+The objective is not merely signal processing but contextual interpretation.
 
 ---
 
