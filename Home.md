@@ -30,13 +30,13 @@ CEPA Logic is a context-oriented analytical framework focused on interpreting ev
 - [[Publications]]
 - [[Roadmap]]
 
-### 📝 Reference
-
-- [[Glossary]]
-
 ### 📝 License
 
 - [[CEPA Logic License]]
+
+### 📝 Reference
+
+- [[Glossary]]
 
 ---
 
