@@ -370,3 +370,5 @@ This realization became one of the foundations of CEPA Logic.
 CEPA Logic represents the result of a gradual evolution from traditional signal-processing techniques toward context-driven behavioural analysis.
 
 Rather than replacing earlier approaches, CEPA builds upon them and integrates their strengths into a framework focused on meaning, context, patterns, and decision-making.
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
