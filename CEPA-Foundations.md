@@ -127,3 +127,4 @@ The foundations of CEPA Logic combine:
 
 Together, these concepts define a context-oriented approach to volume stabilization in AdBuster PRO, emphasizing appropriate responses over reactions to isolated measurements.
 
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
