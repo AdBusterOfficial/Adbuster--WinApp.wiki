@@ -168,3 +168,5 @@ The response depends not on the event alone but on its contextual meaning.
 ## Formal Definition
 
 CEPA Logic is a context-oriented analytical framework that interprets observations through contextual understanding, evaluation, behavioural pattern recognition, and adaptive decision processes in order to support stable, meaningful, and context-aware responses within dynamic environments.
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
