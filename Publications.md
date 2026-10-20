@@ -57,3 +57,5 @@ Together, these documents provide a starting point for understanding the relatio
 *Author: D.P-G. | Dublin, Ireland*
 
 *Project: AdBuster PRO — CEPA Logic*
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
