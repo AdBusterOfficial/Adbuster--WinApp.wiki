@@ -350,3 +350,5 @@ The chosen response depends on contextual meaning rather than the observation al
 The CEPA Decision Model is a context-driven decision framework that evaluates observations through contextual understanding, behavioral interpretation, historical comparison, and confidence assessment in order to produce stable, meaningful, and proportional actions.
 
 Its primary objective is not rapid reaction, but informed decision-making.
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
