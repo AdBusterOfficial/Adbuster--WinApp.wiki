@@ -1,10 +1,10 @@
 # ⚙️ CEPA Foundations — Behavioural Logic of AdBuster PRO
 
 <p align="center">
-  <img src="https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/header.png" alt="AdBuster PRO Header" width="100%">
+  <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
 </p>
 
-## 🧩 Overview
+## Overview
 
 CEPA Logic is the behavioural decision framework within AdBuster PRO. It evaluates how acoustic measurements and behavioural patterns evolve over time to determine when a volume adjustment may be appropriate.
 
@@ -14,7 +14,7 @@ This document introduces the foundational concepts behind CEPA Logic and its rol
 
 ---
 
-## 🎛️ 1. Behavioural Analysis
+## 1. Behavioural Analysis
 
 CEPA Logic evaluates patterns in measured audio characteristics over time, including:
 
@@ -27,7 +27,7 @@ CEPA Logic evaluates patterns in measured audio characteristics over time, inclu
 
 The objective is to distinguish meaningful changes in behaviour from temporary fluctuations that do not necessarily require a control response.
 
-## 🎧 2. Acoustic Metrics
+## 2. Acoustic Metrics
 
 The system can use numerical audio features to characterize observed sound:
 
@@ -38,7 +38,7 @@ The system can use numerical audio features to characterize observed sound:
 
 These measurements provide inputs for behavioural analysis. RMS is not, by itself, a direct measurement of perceived loudness.
 
-## 🔍 3. Contextual Interpretation
+## 3. Contextual Interpretation
 
 Depending on the implemented version and configuration, the system may distinguish between different types of observed audio behaviour:
 
@@ -51,7 +51,7 @@ Depending on the implemented version and configuration, the system may distingui
 
 Context labels represent analytical categories, not guaranteed identification of the actual content. Each category may be associated with different decision rules and control constraints.
 
-## 📊 4. Trend and Stability Analysis
+## 4. Trend and Stability Analysis
 
 CEPA Logic can evaluate temporal characteristics such as:
 
@@ -63,7 +63,7 @@ CEPA Logic can evaluate temporal characteristics such as:
 
 Considering observations over time helps reduce unnecessary responses to isolated changes and supports more consistent decision-making.
 
-## 🔧 5. Reaction Margin System
+## 5. Reaction Margin System
 
 Reaction margins define how much change may be tolerated before a response is considered.
 
@@ -76,7 +76,7 @@ The documented CEPA approach includes concepts such as:
 
 The actual behaviour of these mechanisms depends on their implementation and configuration.
 
-## 🛡️ 6. Safety and Control Constraints
+## 6. Safety and Control Constraints
 
 The AdBuster PRO control design focuses on limiting unnecessary or excessive device-control actions.
 
@@ -90,7 +90,7 @@ The intended safeguards include:
 
 The supported commands and safeguards depend on the specific application version and configuration.
 
-## 🤖 7. Optional Machine-Learning Integration
+## 7. Optional Machine-Learning Integration
 
 CEPA Logic and machine learning have distinct roles within the broader architecture.
 
@@ -103,7 +103,7 @@ Where enabled and implemented, machine learning can contribute:
 
 Machine learning outputs can inform contextual decisions, but they should not be treated as infallible. The availability of ML-independent operation depends on the capabilities of the particular release.
 
-## 🔁 8. Conceptual Processing Flow
+## 8. Conceptual Processing Flow
 
 The overall processing concept can be represented as:
 
@@ -113,7 +113,7 @@ The microphone provides the audio input, acoustic features describe measurable s
 
 AdBuster PRO is designed around local processing and does not require cloud-based audio analysis for its intended core operation.
 
-## 🎯 Summary
+## Summary
 
 The foundations of CEPA Logic combine:
 
