@@ -167,7 +167,9 @@ This sequence illustrates the research concept. It does not guarantee that every
 
 This document focuses on the eleven behavioural patterns associated with the experimental CEPA Logic PRO v13 framework.
 
-For the broader description of contextual inputs, behavioural states, and the experimental engine architecture, see [[CEPA Context-Aware Engine]].
+For the broader description of contextual inputs, behavioural states, and the experimental engine architecture, see: 
+
+[[CEPA Context-Aware Engine]].
 
 The two documents complement each other: the Context-Aware Engine page describes the contextual model, while this page describes the behavioural patterns considered within that model.
 
