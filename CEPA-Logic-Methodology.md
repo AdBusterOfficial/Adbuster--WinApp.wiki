@@ -55,7 +55,7 @@ The methodology assumes that accurate interpretation requires understanding both
 
 ## 3. Stage 1 – Observation
 
-The methodology describes continuous observation of the environment and recording of incoming signals.
+The system continuously observes the environment and records incoming signals.
 
 Examples include:
 
@@ -79,7 +79,7 @@ Raw Observations
 
 ## 4. Stage 2 – Context Collection
 
-The methodology describes the collection of contextual information for each observed event.
+For every observed event, CEPA gathers contextual information.
 
 ### Temporal Context
 
