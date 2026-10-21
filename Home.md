@@ -118,6 +118,6 @@ Conceptual descriptions, laboratory experiments, and development-branch implemen
 All implementation claims should reflect the relevant source code, software version, and verified test results.
 
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Wiki Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
 
 [← Back to AdBuster Repository](https://github.com/AdBusterOfficial/Adbuster--WinApp)
