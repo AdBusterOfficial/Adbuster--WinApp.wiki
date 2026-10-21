@@ -289,12 +289,13 @@ Action Result
 
 ---
 
-### 11. Feedback Loop
+## 11. Feedback Loop
 
 Within the CEPA Logic framework, the outcome of an action can contribute to the context used in subsequent decisions.
 
 The conceptual feedback loop describes how observations, decisions, actions, and their outcomes may inform future contextual analysis. The extent to which this process is implemented depends on the specific software version.
 
+```text
 Decision  
 ↓  
 Action  
@@ -306,6 +307,7 @@ Feedback
 Updated Context  
 ↓  
 Future Decisions
+```
 
 This model illustrates the framework's approach to contextual adaptation over time.
 
