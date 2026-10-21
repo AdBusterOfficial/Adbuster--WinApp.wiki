@@ -6,7 +6,7 @@
 
 ## Overview
 
-CEPA Logic is the behavioural decision framework within AdBuster PRO. It evaluates how acoustic measurements and behavioural patterns evolve over time to determine when a volume adjustment may be appropriate.
+CEPA Logic provides the behavioural decision framework guiding the design of AdBuster PRO. Its documented approach describes how acoustic measurements and behavioural patterns can be evaluated over time to determine when a volume adjustment may be appropriate.
 
 Rather than relying exclusively on isolated signal-level changes, CEPA Logic considers trends, contextual transitions, stability, and previous observations when making decisions.
 
