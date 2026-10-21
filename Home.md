@@ -120,4 +120,4 @@ All implementation claims should reflect the relevant source code, software vers
 
 [← Back to Wiki Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
 
-[← Back to AdBuster Repository](https://github.com/AdBusterOfficial/Adbuster--WinApp)
+[← Back to AdBuster Repository](https://github.com/AdBusterOfficial/Adbuster--WinApp/tree/main#adbuster-20-pro--tv-volume-stabilizer)
