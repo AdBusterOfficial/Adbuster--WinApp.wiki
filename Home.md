@@ -119,3 +119,4 @@ All implementation claims should reflect the relevant source code, software vers
 
 
 [← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to AdBuster Repository](https://github.com/AdBusterOfficial/Adbuster--WinApp)
