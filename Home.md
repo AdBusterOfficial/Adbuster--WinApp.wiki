@@ -135,3 +135,9 @@ All implementation claims should reflect the relevant source code, software vers
 [← Back to Wiki Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
 
 [← Back to AdBuster Repository](https://github.com/AdBusterOfficial/Adbuster--WinApp/tree/main#adbuster-20-pro--tv-volume-stabilizer)
+
+## Connect with the Author
+
+Connect on LinkedIn to follow the research, development, and evolution of CEPA Logic.
+
+[**Visit my LinkedIn profile**](https://www.linkedin.com/in/%E2%98%98%EF%B8%8F-bo-gadzinsky-456970414/)
