@@ -159,7 +159,7 @@ This distinction is important when interpreting runtime behaviour or comparing d
 
 The following repository document provides a related reference for real-time calibration:
 
-[[AdBuster Hybrid — Real-Time Calibration](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/demos/AdBuster_Hybrid_real_time_calibration.md)](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/demos/AdBuster_Hybrid_real_time_calibration.md)
+[AdBuster Hybrid — Real-Time Calibration](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/demos/AdBuster_Hybrid_real_time_calibration.md)
 
 The demonstration should be treated as supporting material for the laboratory configuration. Specific parameter values and behaviour should be attributed to the same build or configuration only where the source and demonstration establish that relationship.
 
