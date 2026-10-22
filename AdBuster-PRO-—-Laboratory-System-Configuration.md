@@ -1,4 +1,7 @@
-# AdBuster PRO — Laboratory System Configuration
+# ☘️ AdBuster PRO — Laboratory System Configuration
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
+</p>
 
 **Author:** D.P-G  
 **Project:** CEPA Logic / AdBuster PRO  
@@ -183,3 +186,5 @@ The AdBuster PRO laboratory configuration combines ML classification, CEPA conte
 Documenting these elements separately helps clarify their roles and supports technical analysis of the experimental system.
 
 **AdBuster PRO remains a separate laboratory and R&D version. The publicly available AdBuster 2.0 prototype has a more limited implementation scope.**
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
