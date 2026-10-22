@@ -141,3 +141,5 @@ All implementation claims should reflect the relevant source code, software vers
 Connect on LinkedIn to follow the research, development, and evolution of CEPA Logic.
 
 [**Visit my LinkedIn profile**](https://www.linkedin.com/in/%E2%98%98%EF%B8%8F-bo-gadzinsky-456970414/)
+
+![LinkedIn.png](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/docs/LinkedIn.png)
