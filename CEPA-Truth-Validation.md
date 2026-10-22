@@ -129,7 +129,7 @@ CEPA provides a separate methodological approach for interpreting observed behav
 
 Depending on the implementation, ML output may provide evidence for a contextual decision, while CEPA-oriented rules may evaluate stability, trends, and the consequences of previous actions.
 
-ML is an optional architectural component only where the relevant build supports operation without it. Its availability and role must be verified for each version.
+Machine learning is an optional component of the experimental architecture where the relevant implementation supports operation without it. Its availability and role must be verified for each version.
 
 Neither ML classification nor CEPA interpretation guarantees correct decisions in every acoustic environment.
 
