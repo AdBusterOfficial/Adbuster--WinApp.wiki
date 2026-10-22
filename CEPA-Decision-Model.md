@@ -1,15 +1,18 @@
 # ☘️ CEPA Decision Model
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
 </p>
 
 ## Overview
 
-The CEPA Decision Model describes how CEPA Logic transforms observations into context-aware decisions.
+The CEPA Decision Model describes how observations may be evaluated to support context-aware decisions within Contextual Event Pattern Analysis (CEPA).
 
-Unlike traditional reactive systems, CEPA Logic does not base decisions solely on event detection. Instead, decisions emerge from the combined evaluation of context, behavioral patterns, historical observations, environmental conditions, and decision confidence.
+Rather than treating every detected event as an automatic reason to act, the model considers contextual information, behavioral patterns, historical observations, and the significance of the available evidence.
 
-The purpose of the model is to ensure that actions are meaningful, proportional, stable, and contextually justified.
+Its purpose is to provide a structured basis for meaningful, proportionate, and stable decision-making.
+
+The model describes a conceptual methodology. Its individual components and decision states are not necessarily implemented in every CEPA-related software version.
 
 ---
 
@@ -19,11 +22,11 @@ The central principle of CEPA decision-making is:
 
 > A detected event is not a decision.
 
-An event is only one piece of information.
+An event is one source of information. Its significance depends on the context in which it occurs and the evidence available for its interpretation.
 
-Before any action is taken, CEPA evaluates contextual evidence, behavioural significance, and potential consequences.
+The decision model therefore distinguishes between observing an event, interpreting its significance, and deciding whether a response is justified.
 
-This approach reduces unnecessary reactions and improves long-term system stability.
+This approach places contextual evaluation before action.
 
 ---
 
@@ -32,32 +35,32 @@ This approach reduces unnecessary reactions and improves long-term system stabil
 ```text
 Observation
       ↓
-Context Analysis
+Contextual Evaluation
       ↓
 Event Recognition
       ↓
-Relationship Evaluation
+Relationship Analysis
       ↓
 Pattern Assessment
       ↓
-Behavior Interpretation
+Behavioral Interpretation
       ↓
-Decision Confidence
+Decision Assessment
       ↓
 Action or Non-Action
 ```
 
-Each stage contributes information that increases understanding and reduces uncertainty.
+The sequence provides a conceptual structure for decision-making. The information available at each stage depends on the specific implementation.
 
 ---
 
 ## Decision Inputs
 
-A CEPA decision may be influenced by multiple factors:
+A CEPA decision may be informed by several categories of information.
 
 ### Observation Data
 
-Raw information collected from the environment.
+Information describing a signal, condition, or event.
 
 Examples include:
 
@@ -65,92 +68,97 @@ Examples include:
 - Environmental changes
 - User interactions
 - State transitions
-- Behavioural indicators
+- Behavioral indicators
 
----
+An observation alone does not establish the meaning or importance of an event.
 
 ### Contextual Information
 
-Context provides meaning to observations.
+Information that helps interpret an observation in relation to its circumstances.
 
 Examples include:
 
 - Current operating conditions
-- Historical events
+- Relevant historical observations
 - Environmental state
 - Recent activity
-- Detected behavioral trends
+- Previously observed behavioral patterns
 
----
+The availability and scope of contextual information depend on the system.
 
 ### Behavioral Patterns
 
-The system evaluates:
+Patterns may help distinguish isolated changes from recurring or context-dependent behavior.
+
+Conceptual examples include:
 
 - Stable patterns
 - Recurring structures
-- Emerging trends
+- Trends and gradual changes
 - Context-dependent behavior
-- Behavioral anomalies
+- Unusual or anomalous patterns
 
-Patterns help determine whether an event is isolated or meaningful.
+A pattern is evidence for interpretation, not automatic proof of a particular cause or outcome.
 
 ---
 
 ## Decision Evaluation Components
 
-CEPA evaluates four primary dimensions.
+The conceptual model considers four primary dimensions.
 
 ### Pattern Stability
 
-Questions:
+Questions may include:
 
 ```text
-Is the observed behavior stable?
-Has it occurred before?
-Does it follow known structures?
+Is the observed behavior relatively stable?
+Has a similar pattern appeared before?
+Does the observation fit an established pattern?
 ```
 
----
+Pattern stability helps assess whether an observation represents a persistent condition or a temporary change.
 
 ### Context Consistency
 
-Questions:
+Questions may include:
 
 ```text
-Does the event match the current context?
-Does the surrounding environment support the observation?
+Is the observation consistent with the available context?
+Do surrounding conditions support this interpretation?
+Are there contextual factors that may change its significance?
 ```
 
----
+Context consistency helps determine whether an event should be interpreted in isolation or in relation to its circumstances.
 
 ### Historical Similarity
 
-Questions:
+Questions may include:
 
 ```text
-Have similar events occurred previously?
-What outcomes resulted?
-Are current conditions comparable?
+Have similar events been observed before?
+Is information about their outcomes available?
+Are the previous and current conditions sufficiently comparable?
 ```
 
----
+Historical comparison may support interpretation when relevant information exists. Similarity alone does not guarantee the same outcome.
 
 ### Behavioral Significance
 
-Questions:
+Questions may include:
 
 ```text
-Does the behavior matter?
-Does it indicate meaningful change?
-Does it affect system objectives?
+Is the observed change relevant to the system's objectives?
+Does it indicate a potentially meaningful change in behavior?
+Would a response be justified by the available evidence?
 ```
+
+Behavioral significance connects interpretation to the decision about whether action is appropriate.
 
 ---
 
 ## Decision Confidence
 
-The combination of all evaluation stages produces decision confidence.
+The conceptual model may consider the combined strength and consistency of the available evidence.
 
 ```text
 Pattern Stability
@@ -160,195 +168,204 @@ Context Consistency
 Historical Similarity
         +
 Behavioral Significance
-        =
-Decision Confidence
+        ↓
+Decision Assessment
 ```
 
-Higher confidence allows stronger decisions.
+This diagram illustrates a relationship between evaluation factors. It does not define a numerical formula or confirm that every implementation calculates a decision-confidence score.
 
-Lower confidence encourages monitoring or deliberate non-reaction.
+When evidence is sufficiently supportive, a response may be justified. When evidence is incomplete or ambiguous, continued observation, delayed action, or non-action may be more appropriate.
+
+Confidence should not be treated as a guarantee that an interpretation is correct.
 
 ---
 
-## Decision States
+## Conceptual Decision States
 
-CEPA Logic supports multiple decision outcomes.
+The following states describe possible outcomes within the CEPA decision model. They are conceptual categories, not a verified list of implemented functions in the public AdBuster 2.0 prototype.
 
 ### Trigger
 
-A response is justified.
+A response may be justified when the available evidence supports action.
 
 ```text
 Meaningful Event
-+
-High Confidence
-=
-Action
+        +
+Supporting Context
+        ↓
+Potential Action
 ```
-
----
 
 ### Hold
 
-Maintain the current state.
+Maintain the current behavior or state when no sufficient reason for change has been established.
 
 ```text
-No Significant Change
-=
-Hold Current Behaviour
+No Sufficient Reason to Change
+        ↓
+Maintain Current State
 ```
-
----
 
 ### Monitor
 
-Continue observation.
+Continue observing when additional information may help clarify the event.
 
 ```text
-Insufficient Evidence
-=
-Gather More Context
+Incomplete Evidence
+        ↓
+Continue Observation
 ```
-
----
 
 ### Ignore
 
-The event provides insufficient contextual significance.
+Take no action when an event is assessed as insufficiently significant for the system's objectives.
 
 ```text
-Low Significance
-=
-No Response Required
+Low Contextual Significance
+        ↓
+No Response
 ```
-
----
 
 ### Escalate
 
-Additional analysis or intervention is required.
+Refer the situation for additional analysis or intervention when its potential impact warrants further evaluation.
 
 ```text
-High Impact
-+
-Uncertain Conditions
-=
-Escalate
+Potentially Significant Impact
+        +
+Unresolved Uncertainty
+        ↓
+Further Evaluation
 ```
-
----
 
 ### Delay Decision
 
-The system intentionally postpones action until additional evidence becomes available.
+Postpone a decision when the available context is insufficient and waiting for additional evidence is appropriate.
 
 ```text
 Incomplete Context
-=
+        ↓
 Decision Deferred
 ```
+
+These states may overlap conceptually. Their precise definitions, priority, and implementation depend on the application.
 
 ---
 
 ## Action Selection
 
-Once a decision is reached, CEPA selects the most appropriate response.
+After a decision has been assessed, an implementation may select a response supported by its available capabilities and operating constraints.
 
-Possible actions include:
+Possible conceptual outcomes include:
 
 - Immediate action
 - Delayed action
-- Monitoring mode
-- Escalation
-- Context update
+- Continued monitoring
+- Further evaluation
+- Contextual information retained for subsequent analysis
 - No action
 
-The response should always remain proportional to contextual significance.
+A response should be proportionate to the event's contextual significance and the system's permitted range of actions.
+
+The decision model does not imply that every listed outcome is available in every implementation.
 
 ---
 
 ## Non-Action as a Decision
 
-A fundamental characteristic of CEPA Logic is that non-action is considered a valid decision.
-
-Traditional systems often assume every detected event requires reaction.
-
-CEPA assumes that:
+A fundamental principle of CEPA Logic is that detecting an event does not automatically require a reaction.
 
 ```text
 Detection ≠ Action
 ```
 
-and
+Non-action may be appropriate when the available evidence does not justify intervention, when a change is insignificant, or when further observation is preferable.
 
 ```text
-No Action
-=
-Deliberate Decision
+Insufficient Reason to Act
+        ↓
+Deliberate Non-Action
 ```
 
-In many situations the most intelligent response is to continue observing without intervening.
+Non-action is therefore a valid possible outcome of contextual evaluation, rather than necessarily a failure to detect an event.
 
 ---
 
-## Continuous Feedback
+## Feedback and Subsequent Decisions
 
-Every decision generates consequences.
-
-These consequences become part of future context.
+The outcome of a decision or action may provide information relevant to later analysis.
 
 ```text
 Decision
       ↓
-Action
+Possible Action
       ↓
-Outcome
+Outcome Observation
       ↓
-Feedback
+Feedback, Where Available
       ↓
-Updated Context
+Context for Subsequent Analysis
 ```
 
-This allows the framework to continuously refine future decisions.
+Depending on the implementation, outcome information may be retained or considered in subsequent decisions.
+
+This feedback concept does not, by itself, imply autonomous learning, automatic threshold adjustment, or continuous model training.
 
 ---
 
 ## Example Decision Scenario
 
+Consider a sudden increase in signal intensity.
+
+### Observation
+
 ```text
-Observation:
 Sudden Increase in Signal Intensity
 ```
 
-CEPA evaluates:
+### Contextual Evaluation
 
 ```text
-Current Context
-      ↓
-Historical Similarity
-      ↓
-Behavior Pattern
-      ↓
-Decision Confidence
+Current Conditions
+        ↓
+Relevant Historical Information
+        ↓
+Observed Pattern
+        ↓
+Behavioral Significance
 ```
 
-Possible outcomes:
+### Possible Outcomes
 
 ```text
-Trigger Action
-Hold State
-Monitor Further
-Ignore Event
+Trigger a Response
+Hold the Current State
+Continue Monitoring
+Ignore the Event
+Delay the Decision
 ```
 
-The chosen response depends on contextual meaning rather than the observation alone.
+The appropriate outcome depends on the contextual evidence, the purpose of the system, and the decision rules available in the particular implementation.
+
+The example illustrates the methodology; it does not assert that every outcome is implemented in AdBuster 2.0.
+
+---
+
+## Relationship to AdBuster Versions
+
+The CEPA Decision Model describes a general decision-making methodology rather than a confirmed inventory of software features.
+
+- **AdBuster 2.0** is the publicly available prototype with limited implemented functionality.
+- **AdBuster PRO** is a separate laboratory and R&D version used to investigate and test additional approaches. It is not publicly available.
+
+The conceptual decision states, evaluation dimensions, and feedback paths described on this page should not be interpreted as proof that all components are implemented in either version.
 
 ---
 
 ## Decision Model Statement
 
-The CEPA Decision Model is a context-driven decision framework that evaluates observations through contextual understanding, behavioral interpretation, historical comparison, and confidence assessment in order to produce stable, meaningful, and proportional actions.
+The CEPA Decision Model is a context-oriented framework for evaluating observations through contextual information, relationship analysis, pattern assessment, and behavioral interpretation to support proportionate decisions.
 
-Its primary objective is not rapid reaction, but informed decision-making.
+Its central principle is that an event should not automatically trigger a response. The decision to act, wait, continue observing, or refrain from acting should depend on the available evidence and the context in which the event occurs.
 
 [← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
