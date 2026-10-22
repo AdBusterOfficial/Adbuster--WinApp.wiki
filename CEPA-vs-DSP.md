@@ -156,3 +156,5 @@ The two approaches can complement each other:
 CEPA Logic is best understood as a contextual analytical and decision-making framework, not as a replacement for DSP.
 
 AdBuster 2.0 is the publicly available prototype with limited implemented functionality. AdBuster PRO is a separate laboratory and R&D version. Descriptions of experimental behaviour or control features should not be taken as confirmation that they are available in the public prototype.
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
