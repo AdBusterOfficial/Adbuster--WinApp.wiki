@@ -5,13 +5,15 @@
 
 # ☘️ CEPA Logic PRO — DIALOG Behaviour
 
+This document describes an experimental DIALOG behaviour scenario within the CEPA Logic PRO research environment.
+
+Dialogue differs from music and advertisements in its acoustic characteristics and listening requirements. The example illustrates how contextual information, observed loudness changes, and a decision margin could be used to evaluate whether a corrective action is appropriate.
+
 <br>
 
 ![CEPA Logic PRO — DIALOG Behaviour](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/labs/cepa_dialog_behaviour.png)
 
-This document describes an experimental DIALOG behaviour scenario within the CEPA Logic PRO research environment.
 
-Dialogue differs from music and advertisements in its acoustic characteristics and listening requirements. The example illustrates how contextual information, observed loudness changes, and a decision margin could be used to evaluate whether a corrective action is appropriate.
 
 ## Real-Time Example
 
