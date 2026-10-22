@@ -31,7 +31,6 @@ The framework explores how systems can evaluate events in context, distinguish m
 - [[CEPA Anti-Oscillation System]]
 - [[CEPA Truth Validation]]
 - [[CEPA Event Recorder]]
-- [[CEPA ML Dynamic Threshold]]
 - [[CEPA vs DSP]]
 - [[CEPA Dialog Behaviour]]
 - [[CEPA Music Behaviour]]
