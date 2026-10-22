@@ -1,4 +1,8 @@
-# CEPA Logic — ML Validation Layer
+# ☘️ CEPA Logic — ML Validation Layer
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
+</p>
 
 This document describes the proposed role of machine-learning output validation within the AdBuster PRO research architecture.
 
