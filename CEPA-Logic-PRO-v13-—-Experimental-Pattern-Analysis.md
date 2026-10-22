@@ -12,7 +12,7 @@ The framework explores how events can be interpreted through patterns of behavio
 
 This document describes eleven behavioural patterns associated with the experimental research model. These patterns represent analytical concepts and proposed control strategies. Depending on the mechanism, an individual pattern may be conceptual, under experimentation, or partially implemented in a research branch.
 
-Their inclusion does not confirm that all eleven patterns are implemented, validated, or available in the publicly downloadable AdBuster PRO application.
+Their inclusion does not confirm that all eleven patterns are implemented, validated, or available in the publicly available AdBuster 2.0 prototype. AdBuster PRO is a separate laboratory and R&D version and is not publicly available.
 
 ## 1. Trend Pattern — Slope Behaviour
 
@@ -167,9 +167,9 @@ This sequence illustrates the research concept. It does not guarantee that every
 
 This document focuses on the eleven behavioural patterns associated with the experimental CEPA Logic PRO v13 framework.
 
-For the broader description of contextual inputs, behavioural states, and the experimental engine architecture, see: 
+For the broader description of contextual inputs, behavioural states, and the experimental engine architecture, see:
 
-[[CEPA Context-Aware Engine]].
+[[CEPA Context-Aware Engine]]
 
 The two documents complement each other: the Context-Aware Engine page describes the contextual model, while this page describes the behavioural patterns considered within that model.
 
@@ -179,7 +179,7 @@ Neither document should be interpreted as proof that every described concept cor
 
 The eleven patterns belong to an experimental research framework. Their implementation status may differ: some may be conceptual design elements, others may have been explored experimentally, and some may be partially implemented in research or development branches.
 
-The presence of a pattern in this document does not confirm that it is implemented, validated, or available in the publicly downloadable AdBuster PRO application.
+The presence of a pattern in this document does not confirm that it is implemented, validated, or available in AdBuster 2.0, the publicly available prototype with limited implemented functionality. AdBuster PRO is a separate laboratory and R&D version used to explore additional approaches and is not publicly available.
 
 Claims about implementation should be based on the relevant source code, the specific software version, and documented test results. Claims about effectiveness should additionally be supported by appropriate evaluation.
 
@@ -191,7 +191,17 @@ The central research principle is to interpret events in context and evaluate wh
 
 The framework explores how contextual information, behavioural patterns, and control constraints may contribute to more stable decision-making. These are research objectives, not guarantees of predictive capability, human-like behaviour, or reliable content understanding.
 
-This document describes the experimental framework and its intended behaviour, not a guarantee that all eleven patterns are implemented in the public application.
+This document describes the experimental framework and its intended behaviour. It does not guarantee that all eleven patterns are implemented in AdBuster 2.0 or that they have been validated through testing.
+
+---
+
+*Framework: CEPA — Contextual Event Pattern Analysis*
+
+*Project: CEPA Logic*
+
+*Author: D.P-G | Dublin, Ireland*
+
+*Status: Experimental research and development*
 
 [← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
 
