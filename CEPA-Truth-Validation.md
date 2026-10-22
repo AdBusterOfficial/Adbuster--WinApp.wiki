@@ -170,3 +170,5 @@ Validation requires more than observing that the application issues a volume com
 The central distinction is between measuring a signal, interpreting its behaviour, and deciding whether to act.
 
 **CEPA is a context-oriented decision methodology. Claims about its operational behaviour must be supported by the implementation and the available validation evidence.**
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
