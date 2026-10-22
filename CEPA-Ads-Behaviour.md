@@ -1,4 +1,9 @@
-# CEPA Logic PRO — ADS Behaviour
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
+</p>
+
+# ☘️ CEPA Logic PRO — ADS Behaviour
 
 ![CEPA Logic PRO — ADS Behaviour](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/labs/cepa_ads_behaviour.png)
 
