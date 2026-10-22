@@ -46,6 +46,8 @@ The framework explores how systems can evaluate events in context, distinguish m
 
 - [[CEPA Logic PRO v13 — Experimental Pattern Analysis]]
 - [[CEPA Evolution Timeline]]
+- [[CEPA Logic Threshold Evolution]]
+- [[CEPA ML Validation]]
 - [[Publications]]
 - [[Roadmap]]
 
