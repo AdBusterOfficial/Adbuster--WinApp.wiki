@@ -30,11 +30,11 @@ The framework explores how systems can evaluate events in context, distinguish m
 - [[Human Volume Logic]]
 - [[CEPA Anti-Oscillation System]]
 - [[CEPA Truth Validation]]
-- [[CEPA Safety Layer]]
-- [[CEPA Trend Engine]]
-- [[CEPA Stability Zones]]
-- [[CEPA Behaviour Categories]]
-- [[CEPA Behaviour Continuity]]
+- [[CEPA Event Recorder]]
+- [[CEPA ML Dynamic Threshold]]
+- [[CEPA vs DSP]]
+- [[CEPA Dialog Behaviour]]
+- [[CEPA Music Behaviour]]
 
 ### 📝 Practical Applications
 
