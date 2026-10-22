@@ -9,6 +9,14 @@
 **Author:** D.P-G  
 **Location:** Dublin, Ireland
 
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/fallback_logic.png" alt="Fallback Logic — Experimental CEPA PRO Model" width="100%">
+</p>
+
+<p align="center"><em>Conceptual diagram of fallback behaviour in the experimental CEPA PRO architecture.</em></p>
+
+
 ## Overview
 
 This document describes an experimental fallback concept for CEPA PRO. It explores how a context-aware decision layer could respond when audio measurements or event classifications become uncertain, unstable, or ambiguous.
