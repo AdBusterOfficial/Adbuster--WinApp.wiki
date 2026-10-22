@@ -3,9 +3,9 @@
   <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
 </p>
 
-<br>
-
 # ☘️ CEPA Logic PRO — DIALOG Behaviour
+
+<br>
 
 ![CEPA Logic PRO — DIALOG Behaviour](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/labs/cepa_dialog_behaviour.png)
 
