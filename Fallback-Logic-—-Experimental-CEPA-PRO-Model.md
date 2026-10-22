@@ -1,6 +1,8 @@
-# Fallback Logic — AdBuster PRO
+# ☘️ Fallback Logic — AdBuster PRO
 
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
+</p>
 
 **Project:** CEPA Logic  
 **Version:** Experimental / implementation-dependent  
@@ -84,3 +86,5 @@ Its effectiveness depends on the implemented rules, volume limits, timing safegu
 This document complements the experimental descriptions of MUSIC, DIALOG, NORMAL, ADS, and AD MODE behaviour.
 
 Together, these materials describe aspects of the CEPA PRO research model. They should not be interpreted as proof that the complete pipeline is implemented in the publicly available AdBuster 2.0 prototype.
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
