@@ -85,3 +85,5 @@ The example should not be interpreted as confirmation that `DRIFT_UP`, adaptive 
 The NORMAL behaviour scenario illustrates how a contextual decision model could evaluate rising loudness against a baseline and reaction margin before selecting a possible corrective action.
 
 Its purpose is to explain the relationship between trend, context, measured difference, and decision-making. Actual behaviour and effectiveness depend on the implementation and validation results.
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
