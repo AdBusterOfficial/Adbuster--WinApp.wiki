@@ -25,6 +25,17 @@ The framework explores how systems can evaluate events in context, distinguish m
 - [[CEPA Decision Model]]
 - [[CEPA Context-Aware Engine]]
 
+### 🧠 Behavioural Components
+
+- [[Human Volume Logic]]
+- [[CEPA Anti-Oscillation System]]
+- [[CEPA Truth Validation]]
+- [[CEPA Safety Layer]]
+- [[CEPA Trend Engine]]
+- [[CEPA Stability Zones]]
+- [[CEPA Behaviour Categories]]
+- [[CEPA Behaviour Continuity]]
+
 ### 📝 Practical Applications
 
 - [[CEPA Case Studies]]
