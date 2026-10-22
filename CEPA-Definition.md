@@ -194,6 +194,4 @@ CEPA (Contextual Event Pattern Analysis) is a context-oriented analytical method
 
 Its central principle is that events should be interpreted in context rather than treated as isolated occurrences. The methodology can guide systems in determining whether an event warrants a response, while the extent of its practical implementation depends on the specific system and software version.
 
----
-
-[[← Back to CEPA Logic Wiki Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
