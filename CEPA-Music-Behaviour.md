@@ -9,6 +9,8 @@ This document describes an experimental MUSIC behaviour scenario from the AdBust
 
 Music differs from dialogue and advertisements in its loudness variation and dynamic structure. This example illustrates how contextual classification and a reaction margin could be used to avoid unnecessary volume adjustments during musical content.
 
+<br>
+
 ![CEPA MUSIC Behaviour](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/labs/cepa_music_behaviour.png)
 
 ## Real-Time Example
