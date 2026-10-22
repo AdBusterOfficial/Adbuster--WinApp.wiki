@@ -51,3 +51,5 @@ This page documents an architectural concept associated with AdBuster PRO resear
 **AdBuster 2.0** is the publicly available prototype with limited implemented functionality. **AdBuster PRO** is a separate laboratory and R&D version and is not publicly available.
 
 Descriptions of experimental architecture must not be treated as confirmation of implemented features in the public prototype.
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
