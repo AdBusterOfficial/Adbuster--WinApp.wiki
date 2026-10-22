@@ -44,6 +44,7 @@ The framework explores how systems can evaluate events in context, distinguish m
 
 ### 🧪 Research & Development
 
+- [[Audio-ML Training Pipeline — Experimental Research]]
 - [[CEPA Logic PRO v13 — Experimental Pattern Analysis]]
 - [[CEPA Evolution Timeline]]
 - [[CEPA Logic Threshold Evolution]]
