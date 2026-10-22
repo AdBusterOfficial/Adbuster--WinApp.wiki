@@ -5,7 +5,7 @@
 </p>
 
 
-![Training Pipeline Diagram](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/labs/AdBuster_CEPA_ML_Training-pipeline.jpg)
+
 
 ## Overview
 
@@ -14,6 +14,8 @@ This page describes an experimental audio-machine-learning training workflow ass
 The workflow outlines the stages involved in preparing labelled audio data, extracting acoustic features, training a classifier, evaluating its outputs, and considering its integration into an audio-control system.
 
 The diagram represents a proposed or experimental workflow. The availability and implementation of individual stages must be verified against the relevant source code, model files, and test records.
+
+![Training Pipeline Diagram](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/labs/AdBuster_CEPA_ML_Training-pipeline.jpg)
 
 ## Pipeline Breakdown
 
