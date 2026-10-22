@@ -243,3 +243,5 @@ Its central design principle is to distinguish between detecting an acoustic eve
 The objective is not to react to every loud sound, but to develop a more selective, stable, and context-sensitive volume-control strategy.
 
 *AdBuster PRO is experimental laboratory work. The public AdBuster 2.0 prototype has a separate and more limited implementation scope.*
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
