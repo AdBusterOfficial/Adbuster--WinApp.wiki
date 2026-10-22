@@ -80,3 +80,5 @@ The example should not be interpreted as confirmation that dialogue-specific mar
 The DIALOG scenario illustrates how a contextual decision framework could evaluate sustained loudness changes during speech and determine whether a volume correction is warranted.
 
 Its purpose is to explain the proposed relationship between context, behavioural classification, a decision margin, and a potential control action. Actual behaviour and effectiveness depend on the implementation and validation results.
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
