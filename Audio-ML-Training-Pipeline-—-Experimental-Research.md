@@ -1,4 +1,9 @@
-# Audio-ML Training Pipeline — AdBuster PRO / CEPA Logic
+# ☘️ Audio-ML Training Pipeline — AdBuster PRO / CEPA Logic
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
+</p>
+
 
 ![Training Pipeline Diagram](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/labs/AdBuster_CEPA_ML_Training-pipeline.jpg)
 
@@ -94,3 +99,5 @@ This page documents an experimental training workflow associated with AdBuster P
 **AdBuster 2.0** is the publicly available prototype with limited implemented functionality. **AdBuster PRO** is a separate laboratory and R&D version and is not publicly available.
 
 Experimental workflows, model-training procedures, and integration details associated with PRO should not be assumed to be present in the public AdBuster 2.0 prototype.
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
