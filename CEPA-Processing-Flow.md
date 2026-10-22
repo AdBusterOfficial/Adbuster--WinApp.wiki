@@ -1,15 +1,16 @@
-# ☘️ CEPA Processing Flow
+# ☘️ # CEPA Processing Flow
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
 </p>
 
 ## Overview
 
-CEPA Processing Flow describes how observations move through the CEPA Logic framework, from initial detection to final action or deliberate non-action.
+CEPA Processing Flow describes the conceptual sequence through which observations may be evaluated using Contextual Event Pattern Analysis (CEPA).
 
-The purpose of the flow is not simply to process events, but to transform observations into contextual understanding before any decision is made.
+The methodology moves from observation to contextual evaluation, pattern interpretation, decision-making, and a possible response or deliberate non-action.
 
-The flow represents the operational pathway through which CEPA Logic interprets reality.
+The flow defines a general analytical model. It does not imply that every stage is implemented in every software version.
 
 ---
 
@@ -18,7 +19,7 @@ The flow represents the operational pathway through which CEPA Logic interprets 
 ```text
 Observation
       ↓
-Context Collection
+Contextual Information
       ↓
 Event Recognition
       ↓
@@ -26,51 +27,47 @@ Relationship Analysis
       ↓
 Pattern Evaluation
       ↓
-Behavior Interpretation
+Behavioral Interpretation
       ↓
 Decision Logic
       ↓
 Action or Non-Action
       ↓
-Feedback
+Outcome Observation
       ↓
-Updated Context
+Context for Subsequent Analysis
 ```
 
-Each stage contributes information that increases contextual understanding and decision confidence.
+The stages provide a structured way to reason about events and their surrounding conditions. The available information and the extent of implementation depend on the specific application or research version.
 
 ---
 
-## Stage 1 – Observation
+## Stage 1 — Observation
 
-The process begins when an event, signal, condition, or behavioral indicator is detected.
+The process begins with an observable signal, condition, event, or behavioral indicator.
 
-Examples include:
+Examples may include:
 
-- Audio changes
+- Audio measurements
 - Environmental changes
 - User interactions
 - State transitions
 - Sensor readings
 - Behavioral indicators
 
-At this stage, no interpretation is performed.
+Observation provides information for subsequent analysis. By itself, it does not establish the meaning, cause, or significance of an event.
 
-The objective is simply to observe and record.
-
-### Output
+### Conceptual Output
 
 ```text
-Raw Observation
+Observation Data
 ```
 
 ---
 
-## Stage 2 – Context Collection
+## Stage 2 — Contextual Information
 
-Every observation is accompanied by contextual information.
-
-CEPA gathers:
+An observation may be evaluated alongside relevant contextual information.
 
 ### Temporal Context
 
@@ -83,24 +80,26 @@ What happened recently?
 ### Environmental Context
 
 ```text
-What conditions surround the event?
-Which external factors are relevant?
+What conditions surround the observation?
+Which external factors may be relevant?
 ```
 
 ### Historical Context
 
 ```text
-Has this happened before?
-How frequently does it occur?
+Has a similar event occurred before?
+How frequently has it been observed?
 ```
 
 ### Behavioral Context
 
 ```text
-What behavior typically precedes or follows this event?
+What patterns or state changes have occurred around the event?
 ```
 
-### Output
+The information available at this stage depends on the system, its data sources, and its implementation.
+
+### Conceptual Output
 
 ```text
 Context Profile
@@ -108,30 +107,32 @@ Context Profile
 
 ---
 
-## Stage 3 – Event Recognition
+## Stage 3 — Event Recognition
 
-The observation is transformed into a structured event.
+An observation may be represented as a structured event when sufficient information is available.
 
-A recognized event may contain:
+A conceptual event record may include:
 
-- Event Type
+- Event type
 - Source
 - Timestamp
 - Duration
-- Intensity
-- Context Reference
+- Intensity or measured magnitude
+- Reference to relevant contextual information
 
-Examples:
+Examples include:
 
 ```text
-Volume Increase
+Volume Change
 State Transition
 Pattern Disruption
-User Activity
+User Interaction
 Environmental Change
 ```
 
-### Output
+These are illustrative event types, not a list of features confirmed in every CEPA-based application.
+
+### Conceptual Output
 
 ```text
 Structured Event
@@ -139,129 +140,128 @@ Structured Event
 
 ---
 
-## Stage 4 – Relationship Analysis
+## Stage 4 — Relationship Analysis
 
-CEPA evaluates how the event relates to surrounding conditions.
+Relationship analysis considers how an event may relate to surrounding observations, conditions, or other events.
 
-Questions include:
+Questions may include:
 
 ```text
-What triggered the event?
-What influenced the event?
-What events are connected?
-Does the event belong to a larger structure?
+Which conditions accompanied the event?
+What observations occurred before or after it?
+Are there recurring relationships between events?
+Does the event appear to belong to a broader pattern?
 ```
 
-The system moves from isolated events toward contextual relationships.
+Observed relationships can support interpretation, but they do not automatically establish causation.
 
-### Output
+### Conceptual Output
 
 ```text
-Relationship Network
+Relationship Assessment
 ```
 
 ---
 
-## Stage 5 – Pattern Evaluation
+## Stage 5 — Pattern Evaluation
 
-CEPA searches for recurring structures and behavioral characteristics.
-
-Pattern categories include:
+Pattern evaluation considers whether observations or events form recurring, changing, stable, or unusual structures.
 
 ### Stable Patterns
 
 ```text
-Predictable
-Repeated
-Consistent
+Repeated behavior
+Consistent measurements
+Relatively stable conditions
 ```
 
 ### Conditional Patterns
 
 ```text
-Context Dependent
-Trigger Based
+Patterns associated with particular conditions
+Behavior that varies with context
 ```
 
 ### Transitional Patterns
 
 ```text
-State Changes
-Behavior Shifts
+State changes
+Shifts in observed behavior
+Movement between different conditions
 ```
 
 ### Anomalous Patterns
 
 ```text
-Unexpected
-Rare
-Contextually Significant
+Unusual observations
+Unexpected changes
+Potentially significant deviations
 ```
 
-The objective is not merely to identify repetition but to discover contextual meaning.
+An unusual event is not necessarily meaningful on its own. Its significance depends on the available context and the purpose of the analysis.
 
-### Output
+### Conceptual Output
 
 ```text
-Pattern Candidate
+Pattern Assessment
 ```
 
 ---
 
-## Stage 6 – Behavior Interpretation
+## Stage 6 — Behavioral Interpretation
 
-The identified patterns are interpreted as behavior.
+Behavioral interpretation considers what an identified pattern may mean within its context.
 
-Questions include:
+Questions may include:
 
 ```text
-Why is this happening?
-Is the behavior expected?
-Is behavior changing?
-What future outcome does this suggest?
+Is the observed behavior consistent with the available context?
+Has the behavior changed?
+Which interpretation is best supported by the evidence?
+What possible consequences should be considered?
 ```
 
-Interpretation converts information into understanding.
+Interpretation is an analytical step, not a guarantee that the system can determine intent, establish causes, or predict future outcomes.
 
-### Output
+### Conceptual Output
 
 ```text
-Behavior Model
+Behavioral Interpretation
 ```
 
 ---
 
-## Stage 7 – Decision Logic
+## Stage 7 — Decision Logic
 
-Decision-making is based on contextual evidence.
+Decision logic evaluates whether the available evidence supports a response.
 
-The framework evaluates:
+Relevant considerations may include:
 
 ```text
 Pattern Stability
         +
-Context Consistency
+Contextual Consistency
         +
-Historical Similarity
+Relevant Historical Evidence
         +
-Behavioral Significance
-        =
-Decision Confidence
+Significance of the Observed Behavior
+        ↓
+Decision Assessment
 ```
 
-Possible decisions include:
+These factors represent a conceptual decision model, not a specified mathematical formula or a guarantee that every implementation calculates a numerical confidence score.
+
+Possible decision outcomes include:
 
 - React
-- Monitor
-- Ignore
-- Escalate
-- Delay Decision
+- Continue monitoring
+- Ignore an insignificant change
+- Escalate for further evaluation
+- Delay a decision until more information is available
 
-A defining characteristic of CEPA Logic is that action is not guaranteed.
+A defining principle of CEPA Logic is that observation does not automatically require action. Depending on the context, non-action may be the more appropriate decision.
 
-Sometimes the correct decision is non-reaction.
-
-### Output
+### Conceptual Output
 
 ```text
 Decision State
@@ -269,93 +269,104 @@ Decision State
 
 ---
 
-## Stage 8 – Action or Non-Action
+## Stage 8 — Action or Non-Action
 
-CEPA executes the most contextually appropriate response.
+Following evaluation, a system implementing the relevant decision logic may perform an action, defer a response, continue monitoring, or take no action.
 
-Possible outcomes include:
+Conceptual outcomes include:
 
 ```text
-Immediate Action
-Delayed Action
-Monitoring Mode
-Escalation
-Context Update
+Immediate Response
+Delayed Response
+Continued Monitoring
+Further Evaluation
 No Action
 ```
 
-Actions should always be proportional to contextual significance.
+Where an action is taken, its scope should be proportionate to the significance of the event and the constraints of the application.
 
-### Output
+Not every outcome listed here is necessarily available in every implementation.
+
+### Conceptual Output
 
 ```text
-Action Result
+Response Outcome
 ```
 
 ---
 
-## Stage 9 – Feedback
+## Stage 9 — Outcome Observation and Feedback
 
-Every decision produces consequences.
-
-These consequences are observed and incorporated into future analysis.
+After a decision or action, the resulting conditions may be observed and considered during subsequent analysis.
 
 ```text
 Decision
       ↓
-Action
+Possible Action
       ↓
-Outcome
+Outcome Observation
       ↓
-Feedback
+Feedback, Where Available
       ↓
-Updated Context
+Context for Subsequent Analysis
 ```
 
-Feedback allows the system to continuously refine contextual understanding.
+Feedback may provide information about the outcome of a decision. Depending on the implementation, this information may be retained, used in later evaluations, or remain outside the system's automated processing.
 
-### Output
+Feedback does not, by itself, imply autonomous learning, automatic parameter adjustment, or continuous model training.
+
+### Conceptual Output
 
 ```text
-Updated Context
+Outcome Information
 ```
 
 ---
 
-## Continuous Adaptive Cycle
+## Processing Cycle
 
-The entire process forms a continuous adaptive loop.
+The CEPA methodology can be represented as a recurring analytical cycle:
 
 ```text
 Observe
       ↓
-Understand
+Evaluate Context
+      ↓
+Analyze Relationships and Patterns
       ↓
 Interpret
       ↓
 Decide
       ↓
-Act
+Act or Refrain from Acting
       ↓
-Learn
+Observe the Outcome, Where Available
       ↓
-Update Context
-      ↓
-Observe
+Use Relevant Information in Subsequent Analysis
 ```
 
-The cycle never truly ends because each result becomes part of future context.
+The cycle may repeat when new observations become available. The extent to which context, history, and feedback are retained or reused depends on the implementation.
 
 ---
 
 ## Processing Philosophy
 
-The CEPA Processing Flow follows a simple principle:
+The CEPA Processing Flow follows a central principle:
 
-> Observation does not create understanding.
->
-> Understanding emerges through context, relationships, patterns, behavior, and interpretation.
+> Observation alone does not establish understanding. Interpretation requires consideration of context, relationships, patterns, and the significance of the available evidence.
 
-The goal of CEPA Logic is therefore not rapid reaction, but context-aware understanding that enables stable and meaningful decisions.
+The objective is not simply to react quickly to individual events. It is to support structured, context-aware decisions, including the decision not to act when the available evidence does not justify a response.
+
+---
+
+## Relationship to AdBuster Versions
+
+This page describes the conceptual CEPA methodology rather than a verified inventory of software capabilities.
+
+- **AdBuster 2.0** is the publicly available prototype, with limited implemented functionality.
+- **AdBuster PRO** is a separate laboratory and R&D version used to investigate and test additional approaches. It is not publicly available.
+- The stages, outputs, and feedback paths described above should not be interpreted as confirmation that every component is implemented in either version.
+
+The processing flow provides a common conceptual reference for documenting the methodology, evaluating experimental approaches, and describing implementation-specific behavior accurately.
 
 [← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
