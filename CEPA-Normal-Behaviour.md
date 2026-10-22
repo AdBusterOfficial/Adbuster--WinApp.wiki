@@ -4,15 +4,19 @@
 
 # ☘️ CEPA Logic PRO — NORMAL Behaviour
 
-<br>
 
-![CEPA Logic PRO — NORMAL Behaviour](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/labs/cepa_normal_behaviour.png)
 
 This document describes an experimental NORMAL behaviour scenario within the AdBuster laboratory research branch.
 
 NORMAL represents regular television content, such as dialogue, programmes, and movies. In this scenario, the contextual decision model evaluates rising loudness and considers whether the change represents an undesirable deviation from the established baseline.
 
 Unlike the MUSIC example, which explores tolerance for natural loudness variation, this scenario focuses on evaluating gradual upward drift.
+
+<br>
+
+![CEPA Logic PRO — NORMAL Behaviour](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/labs/cepa_normal_behaviour.png)
+
+
 
 ## Real-Time Example
 
