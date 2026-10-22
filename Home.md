@@ -32,8 +32,10 @@ The framework explores how systems can evaluate events in context, distinguish m
 - [[CEPA Truth Validation]]
 - [[CEPA Event Recorder]]
 - [[CEPA vs DSP]]
+- [[CEPA Ads Behaviour]]
 - [[CEPA Dialog Behaviour]]
 - [[CEPA Music Behaviour]]
+- [[CEPA Normal Behaviour]]
 
 ### 📝 Practical Applications
 
