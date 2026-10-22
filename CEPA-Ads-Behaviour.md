@@ -5,15 +5,17 @@
 
 # ☘️ CEPA Logic PRO — ADS Behaviour
 
-<br>
-
-![CEPA Logic PRO — ADS Behaviour](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/labs/cepa_ads_behaviour.png)
-
 This document describes an experimental ADS behaviour scenario within the AdBuster laboratory research branch.
 
 Advertisements may differ from dialogue, music, and regular television content in loudness, dynamic range, compression, sound effects, and transitions. These characteristics can contribute to the contextual evaluation of an audio event.
 
 Within the CEPA Logic PRO research model, ADS is treated as a distinct context in which a significant increase in loudness may warrant a corrective response.
+
+<br>
+
+![CEPA Logic PRO — ADS Behaviour](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/labs/cepa_ads_behaviour.png)
+
+
 
 ## Real-Time Example
 
