@@ -18,11 +18,11 @@ The proposed model used:
 - **Refresh interval:** approximately 5 minutes
 - **Design objective:** allow the threshold to follow changing listening conditions over time
 
-This approach was intended to reduce the need for manual calibration. It represents an earlier design concept, not the threshold formula used in the later NR 5 implementation described below.
+This approach was intended to reduce the need for manual calibration. It represents an earlier design concept, not the threshold formula used in the later calibrated threshold model described below.
 
-## 2. NR 5 Threshold Model — Calibration and Auto-Correction
+## 2. Calibrated Threshold Model — Manual Override and Auto-Correction
 
-In the NR 5 implementation described in this document, the threshold is not calculated directly using `AVG − 2`. Instead, calibration establishes the initial threshold, with manual adjustment and limited automatic correction available.
+In the calibrated threshold model described in this document, the threshold is not calculated directly using `AVG − 2`. Instead, calibration establishes the initial threshold, with manual adjustment and limited automatic correction available.
 
 The model includes the following elements:
 
@@ -76,7 +76,7 @@ The exact timing and state transitions should be confirmed against the relevant 
 
 Threshold evolution concerns how a threshold is established and adjusted. It should be distinguished from the separate processes of audio measurement, ML classification, contextual interpretation and volume control.
 
-The earlier design and the NR 5 model describe different approaches to threshold management. A change in threshold calculation does not, on its own, establish that every other detection or stabilization component is active or unchanged.
+The earlier design and the calibrated threshold model describe different approaches to threshold management. A change in threshold calculation does not, on its own, establish that every other detection or stabilization component is active or unchanged.
 
 Features such as ad detection, spike handling, ML classification and behaviour-specific control must be documented according to the implementation in which they have been verified.
 
@@ -85,7 +85,7 @@ Features such as ad detection, spike handling, ML classification and behaviour-s
 The threshold design evolved from an experimental dynamic formula to a model based on calibration, manual override and limited auto-correction.
 
 - **Earlier concept:** dynamic threshold using `AVG − 2`.
-- **NR 5 model described here:** calibrated baseline, GUI adjustment and automatic corrections in steps of one unit.
+- **Later model described here:** calibrated baseline, GUI adjustment and automatic corrections in steps of one unit.
 - **Key distinction:** the later model does not rely on the original `AVG − 2` formula.
 - **Technical consideration:** the actual behaviour depends on the implementation of calibration, buffer calculations, manual mode and correction scheduling.
 
@@ -93,6 +93,6 @@ This document records the evolution of the threshold approach. It does not imply
 
 ## 7. Implementation Status
 
-This is a technical evolution note about the threshold design and the NR 5 implementation reference. It should not be interpreted as a feature list for the public AdBuster 2.0 prototype.
+This is a technical evolution note describing the development of the threshold design, from the earlier experimental formula to a model based on calibration, manual override and limited auto-correction.
 
 **AdBuster 2.0** is the publicly available prototype with limited implemented functionality. **AdBuster PRO** is a separate laboratory and research version and is not publicly available. Experimental designs and implementation details associated with PRO should not be assumed to be present in the public prototype.
