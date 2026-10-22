@@ -1,59 +1,50 @@
-# ☘️ CEPA Definition
+# CEPA Definition
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
 </p>
 
 ## Overview
 
-CEPA Logic is a context-oriented analytical framework designed to interpret events through contextual understanding rather than isolated signal recognition.
+CEPA Logic is a context-oriented analytical methodology designed to interpret events through contextual understanding rather than isolated signal recognition.
 
-The framework focuses on evaluating observations within their surrounding conditions, behavioural history, and environmental context before making decisions or triggering actions. Instead of reacting directly to individual events, CEPA Logic seeks to understand why an event occurred, whether it is significant, and whether a response is truly necessary.
+It focuses on examining observations in relation to their surrounding conditions, relationships with other events, and behavioural patterns. The objective is to evaluate the significance of an event before determining whether a response is appropriate.
 
----
+Rather than treating every observation as an independent trigger, CEPA Logic emphasizes the importance of context, pattern analysis, and reasoned decision-making.
 
 ## What CEPA Means
 
-CEPA represents four interconnected analytical dimensions:
+**CEPA stands for Contextual Event Pattern Analysis.**
 
-### Context
+The name describes four connected concepts that form the foundation of the methodology.
 
-Context describes the conditions surrounding an event.
+### Contextual
 
-It includes environmental factors, previous observations, current system state, historical behaviour, and any information that influences the interpretation of an observation.
+Events are interpreted in relation to their surrounding conditions, previous observations, system state, and relevant environmental factors.
 
-Context answers the question:
+Context helps establish the circumstances in which an event occurs and influences how it should be understood.
 
-**"What is happening around the event?"**
+### Event
 
-### Evaluation
+An event is an observation or occurrence that may require interpretation.
 
-Evaluation determines the significance of an observation within its context.
-
-An event may be relevant, irrelevant, normal, abnormal, temporary, or important depending on the conditions in which it occurs.
-
-Evaluation answers the question:
-
-**"Does this event actually matter?"**
+An event does not automatically justify a response. Its significance depends on the circumstances in which it occurs and its relationship with other observations.
 
 ### Pattern
 
-Patterns emerge through the observation of behaviour over time.
+Patterns emerge from relationships between events, including repetition, sequences, trends, and behavioural changes over time.
 
-Rather than focusing on isolated events, CEPA Logic examines sequences, repetitions, trends, and behavioural characteristics that reveal deeper meaning.
+Pattern analysis helps distinguish recurring behaviour from isolated occurrences and provides additional information for interpreting events.
 
-Pattern analysis answers the question:
+### Analysis
 
-**"Is this part of a larger behavioural structure?"**
+Analysis combines contextual information and observed patterns to evaluate the significance of events and support appropriate decisions.
 
-### Action
+The analysis may help determine whether an event is meaningful, whether further observation is needed, or whether a response is justified.
 
-Action represents the response chosen after contextual analysis, evaluation, and pattern recognition have been completed.
+Together, these four concepts express the central idea of CEPA: **events should be understood in context and in relation to patterns rather than interpreted in isolation.**
 
-Actions should be proportional, justified, and contextually appropriate.
-
-Action answers the question:
-
-**"What should be done now?"**
+Context, Evaluation, Pattern, and Action may describe stages of a conceptual decision process, but they are not the words represented by the acronym CEPA.
 
 ---
 
@@ -65,47 +56,54 @@ The central principle of CEPA Logic is:
 
 The same observation may have different meanings depending on the context in which it occurs.
 
-Meaning emerges not from the event itself, but from the relationship between the event, its context, historical behaviour, and current conditions.
+Meaning emerges from the relationship between an event, its surrounding conditions, relevant historical observations, and other detected patterns.
+
+Consequently, the presence of a signal or event alone does not necessarily determine the appropriate response.
 
 ---
 
 ## Purpose
 
-CEPA Logic was developed to support systems that must operate reliably within dynamic and uncertain environments.
+CEPA Logic was developed as a methodology for systems that must interpret events within dynamic or uncertain environments.
 
-The framework aims to:
+Its objectives include:
 
-- Improve contextual understanding
-- Reduce unnecessary reactions
-- Increase behavioural stability
-- Support adaptive decision processes
-- Distinguish meaningful events from temporary noise
-- Improve long-term consistency
-- Enable context-aware intelligence
+- Supporting contextual interpretation of events.
+- Distinguishing meaningful events from isolated observations.
+- Reducing unnecessary or inappropriate reactions.
+- Supporting behavioural stability and consistent decision-making.
+- Using observed patterns to inform the interpretation of events.
+- Providing a structured approach to context-aware decision processes.
+
+These objectives describe the methodology's intended benefits. Actual results depend on the design and implementation of the system in which CEPA principles are applied.
 
 ---
 
 ## Conceptual Process
 
-The operational flow of CEPA Logic can be described as:
+The CEPA Logic process can be represented conceptually as follows:
 
 ```text
 Observation
-      ↓
+     ↓
 Context Analysis
-      ↓
-Evaluation
-      ↓
-Pattern Recognition
-      ↓
+     ↓
+Event Evaluation
+     ↓
+Pattern Analysis
+     ↓
 Decision
-      ↓
-Action
-      ↓
-Feedback
-      ↓
-Updated Context
+     ↓
+Action or No Action
+     ↓
+Outcome Observation
+     ↓
+Context for Subsequent Analysis
 ```
+
+This sequence illustrates a conceptual relationship between observation, interpretation, decision-making, and subsequent analysis.
+
+The extent to which feedback is collected or used to inform later decisions depends on the specific implementation. The diagram does not imply that every CEPA-based system automatically learns or continuously updates its internal state.
 
 ---
 
@@ -113,23 +111,27 @@ Updated Context
 
 ### Context-Oriented
 
-CEPA Logic interprets observations through contextual understanding.
+CEPA Logic interprets observations in relation to surrounding conditions and relevant contextual information.
 
-### Behaviour-Oriented
+### Event-Focused
 
-The framework focuses on behavioural tendencies and recurring patterns rather than isolated signals.
+The methodology examines events as occurrences that require interpretation rather than treating every detected signal as an automatic trigger.
+
+### Pattern-Oriented
+
+Relationships between events, repetitions, and behavioural trends can contribute to a more informed interpretation.
 
 ### Stability-Focused
 
-Decisions should remain stable and resistant to unnecessary fluctuations.
+The methodology emphasizes appropriate and consistent responses while seeking to avoid unnecessary reactions to isolated or insignificant events.
 
-### Adaptive
+### Adaptive in Principle
 
-Context evolves continuously as new observations are incorporated.
+Contextual information and observed patterns may inform subsequent decisions. The extent of adaptation depends on the design and implementation of the particular system.
 
 ### Domain-Independent
 
-The framework can be applied across multiple domains, including automation, monitoring, behavioural systems, signal analysis, and decision-support environments.
+The methodology can be considered across different domains, including automation, monitoring, signal analysis, behavioural systems, and decision-support environments. Its practical suitability depends on the requirements of each application.
 
 ---
 
@@ -137,36 +139,61 @@ The framework can be applied across multiple domains, including automation, moni
 
 Consider a sudden increase in audio volume.
 
-A traditional reactive system may interpret the event as:
-
-```text
-Volume Increase → Immediate Reaction
-```
-
-A CEPA-based system instead evaluates:
+A simple reactive system may follow this sequence:
 
 ```text
 Volume Increase
-      ↓
-Current Context
-      ↓
-Recent Behaviour
-      ↓
-Pattern Consistency
-      ↓
-Event Significance
-      ↓
-Decision
-      ↓
-Action
+     ↓
+Immediate Reaction
 ```
 
-The response depends not on the event alone but on its contextual meaning.
+A context-oriented approach based on CEPA principles would consider additional information:
+
+```text
+Volume Increase
+     ↓
+Current Context
+     ↓
+Recent Observations
+     ↓
+Pattern Analysis
+     ↓
+Event Significance
+     ↓
+Decision
+     ↓
+Action or No Action
+```
+
+A volume increase might be significant in one situation but normal in another. For example, the same change could occur during a commercial, a musical passage, or a change in programme content.
+
+The appropriate response therefore depends on the available information and the decision logic implemented in the system.
+
+This example illustrates the methodology's reasoning principle. It does not imply that every stage is implemented in every CEPA-based application.
+
+---
+
+## Relationship Between CEPA Logic and Implementation
+
+CEPA Logic describes a broader analytical methodology. Individual applications may implement different parts of that methodology according to their architecture, capabilities, and development stage.
+
+In the AdBuster project:
+
+- **AdBuster 2.0** is the publicly available prototype with limited implemented functionality.
+- **AdBuster PRO** is a separate laboratory and research version that is not publicly available.
+
+Descriptions of conceptual models, experimental mechanisms, and research architectures should not be interpreted as confirmation that those features are implemented in the public prototype.
+
+The methodology and the implementation must therefore be evaluated separately.
 
 ---
 
 ## Formal Definition
 
-CEPA Logic is a context-oriented analytical framework that interprets observations through contextual understanding, evaluation, behavioural pattern recognition, and adaptive decision processes in order to support stable, meaningful, and context-aware responses within dynamic environments.
+CEPA (Contextual Event Pattern Analysis) is a context-oriented analytical methodology for interpreting events through their surrounding conditions and relationships with observed patterns. It supports the evaluation of event significance and context-aware decision-making in dynamic environments.
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+Its central principle is that events should be interpreted in context rather than treated as isolated occurrences. The methodology can guide systems in determining whether an event warrants a response, while the extent of its practical implementation depends on the specific system and software version.
+
+---
+
+[[← Back to CEPA Logic Wiki Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
