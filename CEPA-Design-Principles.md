@@ -1,151 +1,166 @@
 # ☘️ CEPA Design Principles
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
 </p>
 
 ## Overview
 
-CEPA Logic is guided by a set of foundational design principles that define how contextual systems should observe, evaluate, interpret, and respond to events.
+CEPA (Contextual Event Pattern Analysis) is guided by a set of foundational design principles that describe how events can be observed, interpreted in context, evaluated, and used to support decisions.
 
-These principles establish the behavioural philosophy of the framework and provide guidance for designing systems that remain stable, adaptive, and context-aware.
+These principles establish the analytical philosophy of CEPA Logic. They provide guidance for designing systems that aim to make context-aware decisions while maintaining stability and avoiding unnecessary reactions.
+
+The principles describe the methodology's objectives and do not imply that every mechanism is implemented in every CEPA-based system.
 
 ---
 
 ## Principle 1: Context Before Action
 
-No action should be taken solely because an event occurred.
+An event should not automatically trigger an action simply because it has occurred.
 
-Events must first be interpreted within their surrounding context before determining whether a response is necessary.
+Where relevant contextual information is available, it should be considered before determining whether a response is appropriate.
 
 The same event may require different responses under different conditions.
 
 ```text
-Wrong:
+Simple Reactive Approach:
 Event → Action
 
-CEPA:
-Event → Context → Decision → Action
+Context-Oriented Approach:
+Event → Context → Evaluation → Decision → Action or No Action
 ```
 
 ---
 
 ## Principle 2: Meaning Over Detection
 
-Detection alone is insufficient.
+Detection alone is insufficient to establish the significance of an event.
 
-Identifying that something happened does not explain what it means.
+Identifying that something happened does not necessarily explain what it means or whether it requires a response.
 
-A CEPA-based system focuses on contextual meaning rather than simple event recognition.
+CEPA Logic emphasizes contextual interpretation rather than treating event recognition as the final decision.
 
-The objective is understanding, not merely detection.
+The objective is to evaluate meaning, not merely detect occurrences.
 
 ---
 
 ## Principle 3: Behaviour Over Events
 
-Individual observations rarely provide reliable information.
+Individual observations may provide only limited information about a changing environment.
 
-Meaningful understanding emerges through observing behavioural patterns over time.
+Where sufficient observations are available, patterns over time can provide additional insight into sequences, tendencies, trends, and recurring behaviour.
 
-Systems should evaluate sequences, tendencies, trends, and recurring structures rather than isolated occurrences.
+CEPA Logic therefore emphasizes relationships between observations rather than relying exclusively on isolated events.
 
 ```text
-Single Event = Limited Information
+Single Observation:
+Limited Context
 
-Behaviour Over Time = Meaningful Information
+Observations Over Time:
+Potentially More Informative Patterns
 ```
 
 ---
 
 ## Principle 4: Stability Before Sensitivity
 
-A system that reacts to everything quickly becomes unstable.
+A system that responds to every small fluctuation may produce unnecessary actions or unstable behaviour.
 
-CEPA Logic prioritizes behavioural stability over maximum sensitivity.
+CEPA Logic emphasizes the importance of stability and proportional responses rather than maximizing sensitivity at all costs.
 
-Missing an insignificant event is often preferable to reacting unnecessarily.
+The objective is not to react to every change, but to distinguish changes that matter from those that do not justify intervention.
 
-The framework seeks proportional responses rather than immediate reactions.
+The appropriate balance between sensitivity and stability depends on the application and its requirements.
 
 ---
 
-## Principle 5: Adaptive Context
+## Principle 5: Context-Aware Adaptation
 
-Context is not static.
+Context may change as new observations become available and environmental conditions evolve.
 
-Every observation contributes to the current understanding of the environment.
+A context-oriented system should account for relevant changes when interpreting subsequent events.
 
-As conditions change, contextual interpretation must evolve accordingly.
+The way contextual information is updated, retained, or used depends on the system's design and implementation.
 
 ```text
 Observation
       ↓
-Updated Context
+Contextual Evaluation
       ↓
-Future Decisions
+Decision
+      ↓
+Information Available for Subsequent Decisions
 ```
+
+This principle does not require automatic learning or continuous adaptation in every implementation.
 
 ---
 
 ## Principle 6: Decisions Require Evidence
 
-Actions should be supported by sufficient contextual evidence.
+Decisions should be supported by relevant information rather than by an isolated observation alone.
 
-A single observation should rarely trigger significant responses.
+Where possible, multiple indicators and their relationships should be considered when evaluating an event.
 
-Confidence increases as multiple contextual indicators align.
+The amount of evidence required should reflect the significance and potential consequences of the action.
 
-The greater the impact of an action, the stronger the supporting evidence should be.
+This principle encourages reasoned decision-making without assuming that uncertainty can always be eliminated.
 
 ---
 
 ## Principle 7: Proportional Response
 
-Not all events require the same level of reaction.
+Different events may justify different responses.
 
-The intensity of a response should be proportional to the contextual significance of the event.
+The nature and intensity of a response should be appropriate to the significance of the event and the surrounding conditions.
 
-Minor anomalies should not trigger major interventions.
+Minor or uncertain changes should not automatically result in excessive intervention.
+
+Where no action is justified, maintaining the current state may be the appropriate decision.
 
 ---
 
-## Principle 8: Feedback Improves Understanding
+## Principle 8: Feedback Can Inform Future Decisions
 
-Actions influence future observations.
+The outcome of an action may provide information that is relevant to subsequent observations and decisions.
 
-Every decision becomes part of the future context that the system must evaluate.
+Where a system records or uses such information, it can contribute to later contextual evaluation.
 
-Learning and adaptation emerge through continuous feedback.
+The extent to which feedback is collected, retained, or incorporated depends on the implementation.
 
 ```text
 Observation
       ↓
 Decision
       ↓
-Action
+Action or No Action
       ↓
-Feedback
+Outcome Observation
       ↓
-Updated Context
+Potential Input to Subsequent Analysis
 ```
+
+Feedback does not necessarily imply machine learning, autonomous adaptation, or automatic modification of system behaviour.
 
 ---
 
-## Principle 9: Noise Is Not Knowledge
+## Principle 9: Noise Is Not Necessarily Meaningful Information
 
-Dynamic environments naturally contain noise, fluctuations, and temporary anomalies.
+Dynamic environments naturally contain fluctuations, noise, and temporary anomalies.
 
-The framework should distinguish meaningful behavioural changes from random variation.
+A measured change should not automatically be interpreted as a meaningful event.
 
-Noise should not be mistaken for information.
+CEPA Logic encourages the evaluation of observations in context to help distinguish relevant changes from variations that do not justify a response.
+
+The ability to distinguish noise from meaningful information depends on the available evidence and the methods used.
 
 ---
 
 ## Principle 10: Domain Independence
 
-The principles of CEPA Logic are independent of any specific application domain.
+The principles of CEPA Logic are intended to be applicable across different problem domains.
 
-The framework can be applied to:
+Potential application areas include:
 
 - Audio analysis
 - Automation systems
@@ -155,7 +170,9 @@ The framework can be applied to:
 - Intelligent control systems
 - Context-aware applications
 
-The core principles remain unchanged regardless of implementation.
+The analytical principles can remain relevant across domains, although the data, evaluation methods, decision rules, and practical implementation will differ.
+
+Domain independence does not imply that every application is suitable for CEPA or that the same implementation can be used unchanged in every domain.
 
 ---
 
@@ -165,27 +182,32 @@ The philosophy of CEPA Logic can be summarized as:
 
 > Understand before reacting.
 
-A system should seek contextual understanding before deciding whether action is necessary.
+A system should consider the available context before determining whether an action is necessary.
 
-The quality of a response depends not on how quickly a system reacts, but on how accurately it understands the situation.
+The objective is not simply to react quickly, but to make decisions that are appropriate to the observed event, its context, and the evidence available.
 
 ---
 
 ## Summary
 
-CEPA Logic is built upon ten foundational principles:
+CEPA Logic is guided by ten foundational design principles:
 
 1. Context Before Action
 2. Meaning Over Detection
 3. Behaviour Over Events
 4. Stability Before Sensitivity
-5. Adaptive Context
+5. Context-Aware Adaptation
 6. Decisions Require Evidence
 7. Proportional Response
-8. Feedback Improves Understanding
-9. Noise Is Not Knowledge
+8. Feedback Can Inform Future Decisions
+9. Noise Is Not Necessarily Meaningful Information
 10. Domain Independence
 
-Together these principles define the behavioural and contextual foundation of the CEPA Logic framework.
+Together, these principles establish the analytical and behavioural philosophy of CEPA (Contextual Event Pattern Analysis).
+
+They describe how contextual interpretation and pattern analysis can support more considered decision-making, while leaving the extent of implementation to the design and capabilities of each system.
+
+In the AdBuster project, the publicly available AdBuster 2.0 is a prototype with limited implemented functionality. AdBuster PRO is a separate laboratory and R&D version and is not publicly available. The principles described here should not be interpreted as a claim that all of them are fully implemented in the public prototype.
+
 
 [← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
