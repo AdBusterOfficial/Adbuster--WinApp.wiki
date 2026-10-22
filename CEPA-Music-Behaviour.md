@@ -72,3 +72,5 @@ The public AdBuster 2.0 prototype has limited implemented functionality. Feature
 This example illustrates how a contextual decision model could tolerate a relatively small deviation during music and select `NO ACTION`.
 
 Its purpose is to explain the relationship between context, baseline, measured difference, and reaction margin. Actual behaviour and effectiveness depend on the implementation and its validation.
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
