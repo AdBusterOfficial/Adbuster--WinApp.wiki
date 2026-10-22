@@ -50,6 +50,7 @@ The framework explores how systems can evaluate events in context, distinguish m
 - [[CEPA Logic Threshold Evolution]]
 - [[CEPA ML Validation]]
 - [[Fallback Logic — Experimental CEPA PRO Model]]
+- [[AdBuster PRO — Laboratory System Configuration]]
 - [[Publications]]
 - [[Roadmap]]
 
