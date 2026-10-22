@@ -1,4 +1,10 @@
-# CEPA Logic Threshold Evolution
+# ☘️ CEPA Logic Threshold Evolution
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
+</p>
+
+
 
 **From Dynamic AVG − 2 to Calibrated Baseline, Manual Override and Auto-Correction**
 
