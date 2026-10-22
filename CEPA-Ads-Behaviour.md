@@ -85,3 +85,5 @@ The example should not be interpreted as confirmation that the described classif
 The ADS behaviour scenario illustrates how contextual classification and a decision margin could be used to evaluate a substantial loudness increase and select a possible volume-reduction action.
 
 Its purpose is to explain the relationship between observed audio measurements, behavioural classification, context, and decision-making. Actual response timing and effectiveness depend on the implementation and validation results.
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
