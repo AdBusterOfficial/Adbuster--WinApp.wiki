@@ -151,4 +151,4 @@ Connect on LinkedIn to follow the research, development, and evolution of CEPA L
 
 Follow the newsletter on LinkedIn for project updates, technical insights, experimental development, and research related to AdBuster and CEPA Logic.
 
-[**Subscribe to the Newsletter on LinkedIn →**](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7515027727326916608)
+[← Subscribe to the Newsletter on LinkedIn](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7515027727326916608)
