@@ -143,7 +143,7 @@ All implementation claims should reflect the relevant source code, software vers
 
 Connect on LinkedIn to follow the research, development, and evolution of CEPA Logic and AdBuster.
 
-[[Visit my LinkedIn profile](https://www.linkedin.com/in/%E2%98%98%EF%B8%8F-bo-gadzinsky-456970414/)](https://www.linkedin.com/in/%E2%98%98%EF%B8%8F-bo-gadzinsky-456970414/)
+[Visit my LinkedIn profile](https://www.linkedin.com/in/%E2%98%98%EF%B8%8F-bo-gadzinsky-456970414/)
 
 ![LinkedIn QR Code](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/docs/LinkedIn.png)
 
@@ -151,4 +151,4 @@ Connect on LinkedIn to follow the research, development, and evolution of CEPA L
 
 Follow the newsletter on LinkedIn for project updates, technical insights, experimental development, and research related to AdBuster and CEPA Logic.
 
-[**[Subscribe to the Newsletter on LinkedIn →](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7515027727326916608)**](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7515027727326916608)
+[**Subscribe to the Newsletter on LinkedIn →**](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7515027727326916608)
