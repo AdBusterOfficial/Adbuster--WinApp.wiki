@@ -145,7 +145,7 @@ Connect on LinkedIn to follow the research, development, and evolution of CEPA L
 
 [[Visit my LinkedIn profile](https://www.linkedin.com/in/%E2%98%98%EF%B8%8F-bo-gadzinsky-456970414/)](https://www.linkedin.com/in/%E2%98%98%EF%B8%8F-bo-gadzinsky-456970414/)
 
-![LinkedIn.png](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/docs/LinkedIn.png)
+![LinkedIn QR Code](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/docs/LinkedIn.png)
 
 ## Follow AdBuster & CEPA Logic
 
