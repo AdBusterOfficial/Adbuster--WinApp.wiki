@@ -1,4 +1,7 @@
-# CEPA Logic Limitations
+# ☘️ CEPA Logic Limitations
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
+</p>
 
 ## Overview
 
@@ -93,3 +96,5 @@ They also identify factors that must be considered when designing, implementing,
 The objective is not to maximize complexity, but to provide a structured approach to interpreting observations in context and supporting context-aware decisions.
 
 The practical effectiveness of any implementation must be assessed in relation to its design, available information, intended application, and verified results.
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
