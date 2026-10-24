@@ -4,7 +4,7 @@
   <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
 </p>
 
-## A Context-Oriented Framework for Event Analysis and Decision-Making
+## ☘️ A Context-Oriented Framework for Event Analysis and Decision-Making
 
 **CEPA Logic** (Contextual Event Pattern Analysis) is a context-oriented analytical framework for interpreting events, evaluating behavioural patterns, and supporting context-aware decisions.
 
