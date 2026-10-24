@@ -38,6 +38,8 @@ Techniques such as filtering, noise reduction, Automatic Gain Control (AGC), and
 
 CEPA Logic focuses on evaluating contextual relationships and their relevance to a decision.
 
+CEPA Logic does not claim that AGC or DRC are ineffective, unnecessary or incompatible with every context-aware system.
+
 These approaches can complement one another within the same system, depending on the application's design.
 
 ---
