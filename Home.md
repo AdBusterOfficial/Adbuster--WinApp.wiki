@@ -25,6 +25,7 @@ The framework explores how systems can evaluate events in context, distinguish m
 - [[CEPA Decision Model]]
 - [[CEPA Context-Aware Engine]]
 - [[CEPA Logic Limitations]]
+- [[Why False Positives Matter]]
 
 ### 🧠 Behavioural Components
 
