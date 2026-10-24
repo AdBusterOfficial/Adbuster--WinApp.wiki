@@ -1,3 +1,4 @@
+
 # 🌍 CEPA Logic Knowledge Base
 
 <p align="center">
@@ -72,7 +73,7 @@ This knowledge base brings together the framework's concepts, methodology, desig
 
 ✔ Framework definition documented
 
-✔ Methodology established
+✔ Methodology documented
 
 ✔ Design principles documented
 
@@ -82,7 +83,7 @@ This knowledge base brings together the framework's concepts, methodology, desig
 
 🚧 Experimental behavioural mechanisms under research and development
 
-The status of individual mechanisms depends on the relevant implementation and software version. Experimental research should not be interpreted as confirmation that every described mechanism is available in the publicly downloadable AdBuster PRO application.
+The status of individual mechanisms depends on the relevant implementation and software version. Experimental research should not be interpreted as confirmation that every described mechanism is implemented in the public AdBuster 2.0 prototype. AdBuster PRO is a separate laboratory and research version that is not publicly available.
 
 ---
 
@@ -90,9 +91,9 @@ The status of individual mechanisms depends on the relevant implementation and s
 
 CEPA Logic explores how systems can observe, interpret, evaluate, and respond to contextual events while maintaining behavioural stability and avoiding unnecessary reactions.
 
-The framework was developed through practical experimentation in real-time audio analysis and adaptive behavioural systems.
+The framework has been developed through practical experimentation in real-time audio analysis and adaptive behavioural systems.
 
-The AdBuster project provides a practical application context for this research. Experimental development branches may contain mechanisms and configurations that are not included in the publicly available application.
+The AdBuster project provides a practical application context for this research. Experimental development branches may contain mechanisms and configurations that are not included in the public AdBuster 2.0 prototype.
 
 ---
 
@@ -102,7 +103,7 @@ CEPA Logic PRO v13 describes an experimental behavioural analysis engine associa
 
 Its research framework covers eleven behavioural patterns involving trends, drift, spikes, stability, deadzones, context shifts, recovery behaviour, correction timing, music, dialogue, and advertisement handling.
 
-These patterns describe the experimental framework and its intended behaviour. Their implementation may vary, and they must not be presented as verified features of the public application without confirmation against the relevant source code and software version.
+These patterns describe the experimental framework and its intended behaviour. Their implementation may vary, and they must not be presented as verified features of the public AdBuster 2.0 prototype without confirmation against the relevant source code and software version.
 
 For the detailed description, see [[CEPA Logic PRO v13 — Experimental Pattern Analysis]].
 
@@ -110,11 +111,11 @@ For the detailed description, see [[CEPA Logic PRO v13 — Experimental Pattern 
 
 ## ⚡ Quick Navigation
 
-Start here:
+**Start here:**
 
 ➡ [[CEPA Definition]]
 
-Then continue with:
+**Then continue with:**
 
 ➡ [[CEPA Design Principles]]
 
@@ -124,7 +125,7 @@ Then continue with:
 
 ➡ [[CEPA Case Studies]]
 
-For experimental research:
+**For experimental research:**
 
 ➡ [[CEPA Logic PRO v13 — Experimental Pattern Analysis]]
 
@@ -138,18 +139,19 @@ Conceptual descriptions, laboratory experiments, and development-branch implemen
 
 All implementation claims should reflect the relevant source code, software version, and verified test results.
 
+---
 
 [← Back to Wiki Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
 
 [← Back to AdBuster Repository](https://github.com/AdBusterOfficial/Adbuster--WinApp/tree/main#adbuster-20-pro--tv-volume-stabilizer)
 
-## Connect with the Author
+## 📝 Connect with the Author
 
 Connect on LinkedIn to follow the research, development, and evolution of CEPA Logic and AdBuster.
 
 [← Visit my LinkedIn profile](https://www.linkedin.com/in/%E2%98%98%EF%B8%8F-bo-gadzinsky-456970414/)
 
-![LinkedIn QR Code](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/docs/LinkedIn.png)
+![LinkedIn QR Code](https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/docs/LinkedIn.png)
 
 ## Follow AdBuster & CEPA Logic
 
