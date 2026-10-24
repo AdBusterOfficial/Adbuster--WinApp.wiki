@@ -24,6 +24,7 @@ The framework explores how systems can evaluate events in context, distinguish m
 - [[CEPA Processing Flow]]
 - [[CEPA Decision Model]]
 - [[CEPA Context-Aware Engine]]
+- [[CEPA Logic Limitations]]
 
 ### 🧠 Behavioural Components
 
