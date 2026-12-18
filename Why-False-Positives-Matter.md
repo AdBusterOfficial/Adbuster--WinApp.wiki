@@ -92,4 +92,4 @@ CEPA Logic focuses on this contextual evaluation stage. Its purpose is not to pr
 
 **The objective is not simply to detect more events, but to make better-informed decisions about which events warrant a response.**
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
