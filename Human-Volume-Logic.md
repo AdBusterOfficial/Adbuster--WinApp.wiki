@@ -244,4 +244,4 @@ The objective is not to react to every loud sound, but to develop a more selecti
 
 *AdBuster PRO is experimental laboratory work. The public AdBuster 2.0 prototype has a separate and more limited implementation scope.*
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
