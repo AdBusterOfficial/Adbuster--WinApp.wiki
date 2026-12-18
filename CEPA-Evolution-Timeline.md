@@ -259,4 +259,4 @@ The framework's conceptual methodology, experimental research, and publicly avai
 **Location:** Dublin, Ireland  
 **Status:** Framework development and research
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
