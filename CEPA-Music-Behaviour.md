@@ -73,4 +73,4 @@ This example illustrates how a contextual decision model could tolerate a relati
 
 Its purpose is to explain the relationship between context, baseline, measured difference, and reaction margin. Actual behaviour and effectiveness depend on the implementation and its validation.
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
