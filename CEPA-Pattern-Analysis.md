@@ -189,4 +189,4 @@ This page documents the CEPA Logic PRO v13 research framework. The eleven patter
 Any statement about operational behaviour must be supported by the relevant source code, software version, or verified test results.
 
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
