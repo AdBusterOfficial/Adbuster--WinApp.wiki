@@ -81,4 +81,4 @@ The DIALOG scenario illustrates how a contextual decision framework could evalua
 
 Its purpose is to explain the proposed relationship between context, behavioural classification, a decision margin, and a potential control action. Actual behaviour and effectiveness depend on the implementation and validation results.
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
