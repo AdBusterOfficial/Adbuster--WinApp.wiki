@@ -1,4 +1,4 @@
-# ☘️ CEPA Logic — Interactive Demonstrations & Research Labs
+# ☘️ Interactive Demonstrations & Research Labs
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
