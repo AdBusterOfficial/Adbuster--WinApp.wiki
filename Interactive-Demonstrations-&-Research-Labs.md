@@ -88,4 +88,4 @@ Detection is easy. Understanding whether a system should react is much harder.
 
 **Context Before Action.**
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home]([← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki))
