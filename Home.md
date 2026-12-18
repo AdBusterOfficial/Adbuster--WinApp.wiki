@@ -47,6 +47,10 @@ This knowledge base brings together the framework's concepts, methodology, desig
 - [[CEPA Case Studies]]
 - [[CEPA Use Cases]]
 
+### 🎮 Interactive Demonstrations & Research Labs
+
+- [[CEPA Logic — Interactive Demonstrations & Research Labs]]
+
 ### 🧪 Research & Development
 
 - [[Audio-ML Training Pipeline — Experimental Research]]
