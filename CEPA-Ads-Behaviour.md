@@ -86,4 +86,4 @@ The ADS behaviour scenario illustrates how contextual classification and a decis
 
 Its purpose is to explain the relationship between observed audio measurements, behavioural classification, context, and decision-making. Actual response timing and effectiveness depend on the implementation and validation results.
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
