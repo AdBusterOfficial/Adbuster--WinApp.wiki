@@ -52,4 +52,4 @@ This page documents an architectural concept associated with AdBuster PRO resear
 
 Descriptions of experimental architecture must not be treated as confirmation of implemented features in the public prototype.
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
