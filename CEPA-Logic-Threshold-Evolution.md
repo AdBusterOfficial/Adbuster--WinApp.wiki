@@ -103,4 +103,4 @@ This is a technical evolution note describing the development of the threshold d
 
 **AdBuster 2.0** is the publicly available prototype with limited implemented functionality. **AdBuster PRO** is a separate laboratory and research version and is not publicly available. Experimental designs and implementation details associated with PRO should not be assumed to be present in the public prototype.
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
