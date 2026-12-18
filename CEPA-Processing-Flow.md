@@ -369,4 +369,4 @@ This page describes the conceptual CEPA methodology rather than a verified inven
 
 The processing flow provides a common conceptual reference for documenting the methodology, evaluating experimental approaches, and describing implementation-specific behavior accurately.
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
