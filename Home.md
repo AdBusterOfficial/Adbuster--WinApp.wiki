@@ -49,7 +49,7 @@ This knowledge base brings together the framework's concepts, methodology, desig
 
 ### 🎮 Interactive Demonstrations & Research Labs
 
-- [[Interactive Demonstrations & Research Labs]]
+- [[CEPA Logic — Interactive Demonstrations & Research Labs]]
 
 ### 🧪 Research & Development
 
