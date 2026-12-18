@@ -608,4 +608,4 @@ The central principle remains:
 
 **Context should inform the decision before the system acts.**
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
