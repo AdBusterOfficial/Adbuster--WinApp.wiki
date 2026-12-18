@@ -191,4 +191,4 @@ The central principle is simple:
 
 That is the purpose of the CEPA Anti-Oscillation System.
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
