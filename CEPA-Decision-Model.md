@@ -368,4 +368,4 @@ The CEPA Decision Model is a context-oriented framework for evaluating observati
 
 Its central principle is that an event should not automatically trigger a response. The decision to act, wait, continue observing, or refrain from acting should depend on the available evidence and the context in which the event occurs.
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
