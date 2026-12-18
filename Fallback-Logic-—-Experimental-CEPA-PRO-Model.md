@@ -95,4 +95,4 @@ This document complements the experimental descriptions of MUSIC, DIALOG, NORMAL
 
 Together, these materials describe aspects of the CEPA PRO research model. They should not be interpreted as proof that the complete pipeline is implemented in the publicly available AdBuster 2.0 prototype.
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
