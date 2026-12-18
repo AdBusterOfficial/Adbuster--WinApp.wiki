@@ -102,4 +102,4 @@ This page documents an experimental training workflow associated with AdBuster P
 
 Experimental workflows, model-training procedures, and integration details associated with PRO should not be assumed to be present in the public AdBuster 2.0 prototype.
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
