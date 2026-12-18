@@ -162,4 +162,4 @@ Together, these concepts describe a context-oriented approach to event interpret
 
 The central principle is that an observation should be evaluated in context before a response is selected. The extent to which this principle is implemented in practice depends on the particular system and software version.
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
