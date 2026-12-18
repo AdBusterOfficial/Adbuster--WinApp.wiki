@@ -210,4 +210,4 @@ They describe how contextual interpretation and pattern analysis can support mor
 In the AdBuster project, the publicly available AdBuster 2.0 is a prototype with limited implemented functionality. AdBuster PRO is a separate laboratory and R&D version and is not publicly available. The principles described here should not be interpreted as a claim that all of them are fully implemented in the public prototype.
 
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
