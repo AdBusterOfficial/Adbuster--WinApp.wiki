@@ -58,4 +58,4 @@ Together, these documents provide a starting point for understanding the relatio
 
 *Project: AdBuster PRO — CEPA Logic*
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
