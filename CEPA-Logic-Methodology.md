@@ -411,4 +411,4 @@ Its primary objective is not simply to trigger a reaction, but to evaluate the s
 
 The methodology provides a conceptual foundation for context-aware analysis. Its implementation and operational capabilities depend on the system in which it is applied.
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
