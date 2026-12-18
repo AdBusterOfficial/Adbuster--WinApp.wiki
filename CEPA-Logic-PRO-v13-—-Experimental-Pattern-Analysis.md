@@ -203,5 +203,4 @@ This document describes the experimental framework and its intended behaviour. I
 
 *Status: Experimental research and development*
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
-
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
