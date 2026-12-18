@@ -95,6 +95,6 @@ AdBuster Development Team — Dublin, Ireland — D.P‑G
 
 ---
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
 
 
