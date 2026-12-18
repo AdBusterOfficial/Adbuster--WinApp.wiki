@@ -276,4 +276,4 @@ CEPA Event Recorder describes an approach to structured behavioural event record
 
 Its potential value is to help developers examine what a system observed, which decisions it made, what actions it attempted, and what outcomes followed. The usefulness of that analysis depends on the completeness, reliability, and verified implementation of the recorded data.
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
