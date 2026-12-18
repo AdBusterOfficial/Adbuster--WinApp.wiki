@@ -171,4 +171,4 @@ The central distinction is between measuring a signal, interpreting its behaviou
 
 **CEPA is a context-oriented decision methodology. Claims about its operational behaviour must be supported by the implementation and the available validation evidence.**
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
