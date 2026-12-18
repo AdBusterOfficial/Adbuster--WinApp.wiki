@@ -187,4 +187,4 @@ Documenting these elements separately helps clarify their roles and supports tec
 
 **AdBuster PRO remains a separate laboratory and R&D version. The publicly available AdBuster 2.0 prototype has a more limited implementation scope.**
 
-[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki)
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
