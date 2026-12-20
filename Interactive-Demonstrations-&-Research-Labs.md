@@ -74,7 +74,7 @@ This is a simulated demonstration. It does not access a microphone, control a te
 
 ## 5. CEPA Behaviour Over Time
 
-**Explore:** [Open CEPA Behaviour Over Time](https://adbusterofficial.github.io/Adbuster--WinApp/labs/cepa/think-like-cepa/CEPA_Behaviour_Over_Time_FINAL.html)
+**Explore:** [Open CEPA Behaviour Over Time](https://adbusterofficial.github.io/Adbuster--WinApp/labs/cepa/think-like-cepa/CEPA%20Behaviour%20Over%20Time/)
 
 **Purpose:** Explore how CEPA can interpret sequences of events and evaluate behavioural patterns as conditions change over time.
 
