@@ -1,7 +1,7 @@
 # ☘️ Interactive Demonstrations & Research Labs
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
+<img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
 </p>
 
 **Research Area:** Contextual Event Pattern Analysis  
@@ -71,6 +71,26 @@ The demonstration presents a simulated sequence involving:
 It provides a visual explanation of the relationship between audio monitoring, event detection and system response.
 
 This is a simulated demonstration. It does not access a microphone, control a television or send real infrared commands.
+
+## 5. CEPA Behaviour Over Time
+
+**Explore:** [Open CEPA Behaviour Over Time](https://adbusterofficial.github.io/Adbuster--WinApp/labs/cepa/think-like-cepa/CEPA_Behaviour_Over_Time_FINAL.html)
+
+**Purpose:** Explore how CEPA can interpret sequences of events and evaluate behavioural patterns as conditions change over time.
+
+This interactive research demonstration presents ten scenarios, each containing five successive observations, examined across four contextual conditions.
+
+The 40 illustrative situations explore how the same sequence of events can lead to different interpretations depending on the available context.
+
+Visitors can follow the development of an observation sequence, examine changes in interpretation and compare three possible decision outcomes:
+
+- ACT — take action.
+- WAIT — gather more information.
+- IGNORE — do not intervene.
+
+The demonstration highlights the importance of evaluating event relationships, timing, persistence, uncertainty and changing conditions before selecting a response.
+
+The scenarios and decision outcomes are illustrative research examples. They demonstrate the conceptual reasoning approach and should not be interpreted as the actual CEPA Logic implementation or validated operational rules.
 
 ## Research Scope
 
