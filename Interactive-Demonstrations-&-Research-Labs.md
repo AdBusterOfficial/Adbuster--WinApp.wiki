@@ -90,6 +90,12 @@ Visitors can follow the development of an observation sequence, examine changes 
 
 The demonstration highlights the importance of evaluating event relationships, timing, persistence, uncertainty and changing conditions before selecting a response.
 
+**Relationship with AdBuster**
+
+In the broader AdBuster architecture, CEPA Logic works alongside machine learning (ML) and advertisement detection components. These components provide detection signals and observations, while CEPA interprets them in relation to context, behavioural patterns and available evidence before selecting an appropriate response.
+
+The ACT, WAIT and IGNORE outcomes shown in this demonstration do not represent the overall frequency of AdBuster reactions or the performance of its advertisement detection system.
+
 The scenarios and decision outcomes are illustrative research examples. They demonstrate the conceptual reasoning approach and should not be interpreted as the actual CEPA Logic implementation or validated operational rules.
 
 ## Research Scope
