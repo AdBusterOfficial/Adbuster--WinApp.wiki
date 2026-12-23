@@ -102,7 +102,7 @@ Healthcare, driving and other safety-critical applications should remain explora
 
 ## 7. Project reference
 
-- [CEPA Logic — Contextual Event Pattern Analysis (official project research index)](https://adbusterofficial.github.io/Adbuster--WinApp/labs/cepa/)
+- [CEPA Logic — Contextual Event Pattern Analysis](https://adbusterofficial.github.io/Adbuster--WinApp/labs/cepa/)
 
 This link provides context about the CEPA project. It does not independently establish the novelty, effectiveness or superior performance of CEPA in the application domains discussed above.
 
