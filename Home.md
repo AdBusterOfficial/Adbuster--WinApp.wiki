@@ -60,6 +60,7 @@ This knowledge base brings together the framework's concepts, methodology, desig
 - [[CEPA ML Validation]]
 - [[Fallback Logic — Experimental CEPA PRO Model]]
 - [[AdBuster PRO — Laboratory System Configuration]]
+- [[CEPA Logic – Potential Cross‐Domain Applications]]
 - [[Publications]]
 - [[Roadmap]]
 
