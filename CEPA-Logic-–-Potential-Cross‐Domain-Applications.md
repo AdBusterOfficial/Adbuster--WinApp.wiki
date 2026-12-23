@@ -1,5 +1,9 @@
 # ☘️ CEPA Logic: Potential Cross-Domain Applications
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
+</p>
+
 **CEPA Knowledge Base | Research Concept Note**  
 **Status:** Exploratory; proposed applications have not been validated as CEPA implementations  
 **Framework:** CEPA (Contextual Event Pattern Analysis)  
