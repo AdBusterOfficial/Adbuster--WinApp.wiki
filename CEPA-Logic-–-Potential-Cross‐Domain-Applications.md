@@ -1,4 +1,4 @@
-# CEPA Logic: Potential Cross-Domain Applications
+# ☘️ CEPA Logic: Potential Cross-Domain Applications
 
 **CEPA Knowledge Base | Research Concept Note**  
 **Status:** Exploratory; proposed applications have not been validated as CEPA implementations  
