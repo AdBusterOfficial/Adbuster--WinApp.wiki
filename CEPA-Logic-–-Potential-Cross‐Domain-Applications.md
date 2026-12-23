@@ -106,3 +106,5 @@ These references establish relevant background and the project's stated framewor
 ---
 
 **Research position:** CEPA's cross-domain potential is a set of testable hypotheses. The next meaningful step is an independently reproducible comparison, not a claim of validated transfer or uniqueness.
+
+[← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
