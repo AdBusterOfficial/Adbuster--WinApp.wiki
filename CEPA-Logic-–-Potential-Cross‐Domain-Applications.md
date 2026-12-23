@@ -96,9 +96,6 @@ Healthcare, driving and other safety-critical applications should remain explora
 ## 7. Selected references and project context
 
 - [CEPA Logic — Contextual Event Pattern Analysis (official project research index)](https://adbusterofficial.github.io/Adbuster--WinApp/labs/cepa/)
-- [CEPA Logic — Technical Overview (project documentation)](https://github.com/AdBusterOfficial/Adbuster--WinApp/blob/main/CEPA_Logic_Overview.md)
-- [Event-Based Data in Prognostics and Health Management: A Systematic Review of Models, Challenges, and Applications (2025)](https://www.papers.phmsociety.org/index.php/phmconf/article/view/4425)
-- [Predictive and context-aware temporal modeling for intelligent building automation systems (2026)](https://www.sciencedirect.com/science/article/pii/S2215098626002405)
 
 These references establish relevant background and the project's stated framework. They do **not** establish novelty or superior performance of CEPA in the proposed domains.
 
