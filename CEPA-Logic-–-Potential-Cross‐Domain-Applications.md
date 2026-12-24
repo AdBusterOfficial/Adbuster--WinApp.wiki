@@ -487,8 +487,6 @@ These phases represent a proposed research sequence, not completed project miles
 
 ## 10. Project Reference and Research Position
 
-### CEPA Logic — Contextual Event Pattern Analysis
-
 - [CEPA Logic — Contextual Event Pattern Analysis](https://adbusterofficial.github.io/Adbuster--WinApp/labs/cepa/)
 
 CEPA Logic originated through research and development associated with the AdBuster project.
