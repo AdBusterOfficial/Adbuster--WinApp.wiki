@@ -489,7 +489,7 @@ These phases represent a proposed research sequence, not completed project miles
 
 ### CEPA Logic — Contextual Event Pattern Analysis
 
-🔗 **Official Project Website:** [AdBuster / CEPA Logic](https://adbusterofficial.github.io/AdBusterOfficial/)
+- [CEPA Logic — Contextual Event Pattern Analysis](https://adbusterofficial.github.io/Adbuster--WinApp/labs/cepa/)
 
 CEPA Logic originated through research and development associated with the AdBuster project.
 
@@ -514,3 +514,5 @@ Instead, the research seeks to determine:
 The next meaningful step is reproducible comparative experimentation, not a claim that cross-domain transferability, technical novelty or operational effectiveness has already been established.
 
 **CEPA Logic should ultimately be evaluated by the quality of its experimental evidence, not by the number of potential applications proposed.**
+
+🔗 **Official Project Website:** [AdBuster / CEPA Logic](https://adbusterofficial.github.io/AdBusterOfficial/)
