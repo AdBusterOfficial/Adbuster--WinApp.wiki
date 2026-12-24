@@ -160,7 +160,7 @@ Connect on LinkedIn to follow the research, development, and evolution of CEPA L
 
 Follow the newsletter on LinkedIn for project updates, technical insights, experimental development, and research related to AdBuster and CEPA Logic.
 
-[← Go to Website](https://adbusterofficial.github.io/Adbuster--WinApp/)
+🔗 **Official Project Website:** [AdBuster / CEPA Logic](https://adbusterofficial.github.io/Adbuster--WinApp/)
 
 [← Go to Newsletter](https://github.com/AdBusterOfficial/Adbuster--WinApp/tree/main/newsletter)
 
