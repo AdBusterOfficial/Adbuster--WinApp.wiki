@@ -1,5 +1,9 @@
 # ☘️ CEPA Logic: Potential Cross-Domain Applications
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
+</p>
+
 **CEPA Knowledge Base | Research Concept Note**
 
 **Status:** Exploratory; the applications described here have not been validated as CEPA implementations  
@@ -246,7 +250,7 @@ Healthcare, driving and other safety-critical applications should remain explora
 
 ## 10. Project Reference
 
-- **CEPA Logic — Contextual Event Pattern Analysis**
+- [CEPA Logic — Contextual Event Pattern Analysis](https://adbusterofficial.github.io/Adbuster--WinApp/labs/cepa/)
 
 This link provides context about the CEPA project. It does not independently establish the novelty, effectiveness or superior performance of CEPA in the application domains discussed above.
 
