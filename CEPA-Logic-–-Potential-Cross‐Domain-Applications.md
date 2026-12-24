@@ -4,513 +4,310 @@
   <img src="https://raw.githubusercontent.com/AdBusterOfficial/Adbuster--WinApp/main/labs/cepa/cepa-banner.png" alt="CEPA Logic Banner" width="100%">
 </p>
 
-**CEPA Knowledge Base | Research Concept Note**
+### CEPA Knowledge Base | Research Concept Note
 
-**Status:** Exploratory research concept. Cross-domain applications have not been independently validated as CEPA implementations.  
 **Framework:** CEPA (Contextual Event Pattern Analysis)  
 **Project:** AdBuster / CEPA Logic  
-**Research focus:** Contextual event interpretation, decision stability and behavioural consistency.
+**Status:** Exploratory Research Concept  
+**Research Focus:** Contextual event interpretation, decision stability, behavioural consistency, and anomaly analysis
+
+> **Evidence Boundary:** The cross-domain applications presented here are testable research hypotheses, not independently validated CEPA implementations. The document does not establish technical novelty, superior performance, or operational readiness.
 
 ---
 
-## 1. Purpose and Scope
+## Abstract
 
-CEPA Logic is a context-oriented framework for event interpretation and decision-making developed through the AdBuster project.
+Context-aware processing, temporal event analysis, hysteresis, and history-dependent decision rules are established engineering concepts. CEPA Logic is a proprietary contextual event-analysis and decision framework developed through the AdBuster project. Its research premise is that the interpretation of an observation may depend on event sequence, timing, repetition, surrounding conditions, and previous system responses, rather than solely on the latest measurement. This concept note identifies ten candidate application domains and prioritises three controlled investigations: AI agent behaviour stability, decision oscillation detection, and contextual decision validation. It proposes comparisons against both single-signal rules and strong contextual baselines, with explicit evidence classifications and reproducibility requirements. The objective is to establish whether precisely specified CEPA configurations provide measurable value, where they do not, and under what conditions any observed differences persist.
 
-Its central research premise is that decisions may benefit from considering relationships among events, including their sequence, timing, repetition, surrounding conditions and previous system responses, rather than relying exclusively on isolated signals or fixed thresholds.
-
-The development of AdBuster has provided the original application context for investigating these principles. More recently, cybersecurity and anomaly detection have also become areas of experimental investigation.
-
-This document examines whether similar principles could be useful in other technical domains.
-
-**The applications presented here are research hypotheses, not confirmed CEPA capabilities.**
-
-The purpose is to identify potential research directions, formulate testable questions and establish requirements for meaningful experimental evaluation.
-
-### Research Boundaries
-
-Three distinctions are important:
-
-1. **Existing project research:** Work associated with AdBuster, CEPA decision behaviour and exploratory cybersecurity experiments.
-2. **Proposed cross-domain applications:** Potential uses of contextual event analysis that have not been demonstrated as CEPA implementations.
-3. **Future validation:** Controlled experiments required to determine whether CEPA provides measurable advantages over relevant existing approaches.
-
-These categories should not be treated as equivalent levels of evidence.
-
-### Novelty Considerations
-
-Context-aware processing, temporal event-pattern analysis, hysteresis and adaptive decision-making are established research and engineering concepts.
-
-Identifying a potential application does not establish that CEPA introduces a new method within that domain.
-
-Any claim of technical novelty or superior performance would require:
-
-- A focused literature and patent review.
-- A precise description of the method being evaluated.
-- Comparison with relevant established approaches.
-- Reproducible experimental evidence.
-- Independent scrutiny where appropriate.
+**Keywords:** CEPA Logic; contextual event analysis; temporal patterns; decision stability; AI agent monitoring; anomaly detection; comparative evaluation.
 
 ---
 
-## 2. Potential Application Domains
+## 1. Introduction and Research Scope
 
-The following domains have been identified as possible areas for future investigation.
+### 1.1 Background
 
-| Domain | Illustrative event streams | Potential research question | Key validation considerations |
-|---|---|---|---|
-| **Healthcare monitoring** | Vital-sign trends, activity changes, event timing | Could contextual event sequences reduce unnecessary alerts while preserving sensitivity to important changes? | Clinical oversight, privacy, missed-event consequences |
-| **Driver assistance and mobility** | Speed changes, braking patterns, environmental conditions | Could event history improve decision stability when individual signals conflict? | Safety-critical testing, regulatory requirements, independent safety mechanisms |
-| **Industrial maintenance** | Temperature, vibration, electrical load, machine cycles | Could event relationships distinguish temporary variation from developing faults? | Reliable equipment data, comparison with established predictive-maintenance methods |
-| **Smart homes and assisted living** | Motion, occupancy, routines, device states | Could deviations from established activity patterns be identified without excessive alerts? | Consent, privacy, individual variability |
-| **Robotics** | Sensor events, task states, action history | Could contextual decision checks reduce repeated or contradictory actions? | Safe simulation, independent safety mechanisms |
-| **Energy management** | Consumption, occupancy, temperature, switching history | Could contextual decisions reduce unnecessary switching while maintaining comfort? | Energy measurements, comfort, equipment wear |
-| **Agriculture** | Soil moisture, weather, irrigation events, growth conditions | Could persistent patterns be distinguished from short-lived fluctuations? | Seasonal effects, local conditions, sensor reliability |
-| **Human activity research** | Voluntary, privacy-preserving activity indicators | Could temporal activity changes be described without unsupported conclusions about individuals? | Consent, bias, avoidance of diagnostic inferences |
-| **Traffic operations** | Traffic flow, congestion, incident signals, signal timing | Could event sequences support more stable traffic-management recommendations? | Simulation, fairness, public safety |
-| **AI agent monitoring** | Tool calls, repeated attempts, decision reversals, task outcomes | Could contextual analysis identify unstable or repetitive agent behaviour? | Trace quality, false alarms, independent evaluation |
+Automated systems frequently encounter noisy, delayed, incomplete, or contradictory observations. Decisions based only on isolated signals may respond to transient fluctuations or fail to recognise developing patterns. Established techniques already address these issues through filtering, state estimation, hysteresis, event correlation, and contextual rules.
 
-**Research status:** These domains represent possible areas of investigation. Their inclusion does not imply implementation, demonstrated effectiveness or operational readiness.
+CEPA investigates whether a particular configuration of contextual event relationships and decision history can support more appropriate responses. AdBuster provides the original engineering context; cybersecurity and anomaly detection are also areas of exploratory CEPA research. Neither context establishes effectiveness in unrelated domains.
 
----
+### 1.2 Central Research Question
 
-## 3. Priority Experimental Research Areas
+> Does a precisely specified CEPA decision method produce measurable and reproducible improvements in event interpretation, decision stability, or behavioural consistency relative to relevant established approaches under equivalent conditions?
 
-Three research areas are particularly suitable for controlled investigation because they allow contextual decision behaviour to be examined through documented event sequences and measurable outcomes.
+### 1.3 Objectives
 
-### 3.1 CEPA AI Behaviour Stability
+1. Identify problems for which temporal and relational context may be relevant.
+2. Define testable hypotheses and appropriate reference outcomes.
+3. Compare documented CEPA configurations with both simple and strong contextual alternatives.
+4. Measure accuracy, stability, responsiveness, costs, and failure conditions.
+5. Determine whether findings generalise and can be independently reproduced.
 
-**Research hypothesis**
+### 1.4 Research Boundaries
 
-A contextual supervisory layer could help identify repeated failed actions, rapid decision reversals or inconsistent action sequences in an AI agent more effectively than a trigger based on an isolated event.
+- **Existing project research:** AdBuster-related decision behaviour and exploratory cybersecurity experiments.
+- **Proposed applications:** Cross-domain possibilities not demonstrated as CEPA implementations.
+- **Future validation:** Controlled, reproducible studies required to assess comparative performance.
 
-**Proposed experimental approach**
+These categories must not be presented as equivalent evidence. Additional context can introduce complexity, latency, and new sources of error; it is not inherently beneficial.
 
-Construct or collect agent activity traces containing:
-
-- Repeated unsuccessful actions.
-- Rapid reversals between competing decisions.
-- Repeated tool calls without meaningful progress.
-- Normal multi-step behaviour that should not trigger intervention.
-- Delayed or incomplete action outcomes.
-
-Compare contextual evaluation against predefined baseline methods.
-
-**Possible experimental outputs**
-
-- `ALLOW` — No intervention required.
-- `DELAY` — Temporarily defer the proposed action.
-- `REVIEW` — Flag the sequence for additional examination.
-- `BLOCK` — Prevent the proposed action within the experimental environment.
-
-These labels are proposed research outputs. They do not establish that an operational CEPA supervisory implementation currently exists.
-
-**Suggested evaluation metrics**
-
-- Precision and recall.
-- False-positive rate.
-- Response latency.
-- Unnecessary intervention frequency.
-- Missed unstable behaviour.
-
-### 3.2 CEPA Decision Oscillation Detection
-
-**Research hypothesis**
-
-Considering event history and recent intervention frequency could reduce unnecessary switching between competing decisions.
-
-**Proposed experimental approach**
-
-Use a simulated controller exposed to:
-
-- Alternating noisy inputs.
-- Short-lived signal spikes.
-- Sustained changes.
-- Contradictory observations.
-- Repeated conditions that previously triggered interventions.
-
-Compare the resulting decisions with single-signal and strong contextual baselines.
-
-**Suggested evaluation metrics**
-
-- Decision reversals per scenario.
-- Response delay to legitimate changes.
-- Missed events.
-- Unnecessary actions.
-- Decision stability under equivalent conditions.
-
-The objective is not simply to minimize decision changes. A stable controller must also respond appropriately when conditions genuinely change.
-
-### 3.3 CEPA Contextual Decision Validation
-
-**Research hypothesis**
-
-Evaluating the sequence and circumstances preceding a proposed action could improve decision consistency compared with using only the latest measurement.
-
-**Proposed experimental approach**
-
-Present identical current measurements with different preceding event histories.
-
-Evaluate whether the resulting decisions:
-
-1. Reflect relevant differences in event context.
-2. Remain consistent with predefined evaluation criteria.
-3. Avoid unnecessary interventions.
-4. Respond appropriately to meaningful changes.
-
-**Suggested evaluation metrics**
-
-- Decision consistency.
-- Context-sensitive classification accuracy.
-- False-positive and false-negative rates.
-- Response latency.
-- Agreement with predefined ground-truth criteria.
-
-A difference between decisions is not automatically an improvement. The difference must be justified by the experimental conditions and evaluation criteria.
-
----
-
-## 4. Common Research Principle Across Domains
-
-The proposed application domains differ in their technical requirements, but they share a common research question:
-
-> **Can relationships between events provide information that improves interpretation or decision-making compared with evaluating events independently?**
-
-CEPA Logic investigates the potential value of several contextual dimensions.
+## 2. Conceptual Foundations
 
 | Contextual dimension | Research question |
 |---|---|
-| **Event sequence** | Does the order of events influence their interpretation? |
-| **Temporal context** | Do intervals between events provide additional information? |
-| **Repetition** | Can repeated events indicate a developing pattern? |
-| **Contextual relationships** | Does combining related signals improve interpretation? |
-| **Decision history** | Should previous decisions influence subsequent responses? |
-| **Behavioural stability** | Can historical context help reduce unnecessary or contradictory actions? |
+| Event sequence | Does event order affect interpretation? |
+| Temporal context | Do intervals and timing carry useful information? |
+| Repetition | Does recurrence indicate a persistent condition? |
+| Contextual relationships | Do related observations provide information beyond isolated signals? |
+| Decision history | Should earlier interventions affect later responses? |
+| Behavioural stability | Can history reduce unnecessary or contradictory actions? |
 
-These dimensions provide a common basis for designing experiments across different domains.
+A key distinction is between **decision stability** and **decision quality**. A controller may appear stable because it rarely changes state, yet fail to respond when conditions genuinely change. Evaluations must therefore assess stability alongside responsiveness, missed events, and intervention costs.
 
-However, their usefulness must be evaluated separately for each application.
+## 3. Candidate Application Domains
 
-**The presence of contextual information does not automatically imply better decisions.**
+The following domains represent hypotheses for future investigation, not implemented or validated CEPA capabilities.
 
-Additional context may introduce complexity, delay or new sources of error. Any claimed improvement must therefore be demonstrated through controlled comparisons.
+| Domain | Illustrative event streams | Potential research question | Principal validation considerations |
+|---|---|---|---|
+| Healthcare monitoring | Vital-sign trends, activity, event timing | Can unnecessary alerts decrease without increasing missed important changes? | Clinical oversight, privacy, missed-event consequences |
+| Driver assistance and mobility | Speed, braking, environmental conditions | Can event history stabilise decisions under conflicting signals? | Safety-critical testing, regulatory requirements, independent safety mechanisms |
+| Industrial maintenance | Temperature, vibration, load, machine cycles | Can developing faults be distinguished from temporary variation? | Credible equipment data, established predictive-maintenance baselines |
+| Smart homes and assisted living | Motion, occupancy, routines, device states | Can deviations be identified without excessive alerts? | Consent, privacy, individual variability |
+| Robotics | Sensor events, task states, action history | Can repeated or contradictory actions be reduced? | Safe simulation, independent safety mechanisms |
+| Energy management | Consumption, occupancy, temperature, switching | Can unnecessary switching decrease while maintaining comfort? | Energy measurements, comfort, equipment wear |
+| Agriculture | Soil moisture, weather, irrigation, growth conditions | Can persistent conditions be separated from short fluctuations? | Seasonal variation, local conditions, sensor reliability |
+| Human activity research | Voluntary, privacy-preserving activity indicators | Can temporal changes be described without unsupported personal conclusions? | Consent, bias, avoidance of diagnostic inference |
+| Traffic operations | Flow, congestion, incident signals, timing | Can event sequences support stable recommendations? | Simulation, fairness, public safety |
+| AI agent monitoring | Tool calls, retries, reversals, outcomes | Can unstable or ineffective behaviour be recognised? | Trace quality, benign lookalikes, independent evaluation |
 
----
+Healthcare, mobility, and other safety-critical applications should remain exploratory until specialist review, appropriate validation, safeguards, and applicable approvals are established.
 
-## 5. Potential Research Directions
+## 4. Priority Experiment I: AI Agent Behaviour Stability
 
-The proposed applications can be organised into three broader research directions.
+### Hypothesis H1
 
-### 5.1 Contextual Event Interpretation
+A contextual supervisory method incorporating action history and event relationships may identify predefined unstable agent behaviour more accurately than isolated-event triggers.
 
-**Research objective**
+### Experimental Design
 
-Investigate whether relationships among events can help distinguish meaningful patterns from temporary or isolated variations.
+Use documented local or simulated agent traces representing:
 
-**Potential application areas**
+- Repeated unsuccessful actions.
+- Rapid reversals between decisions.
+- Repeated tool calls without meaningful progress.
+- Legitimate multi-step activity that must not trigger intervention.
+- Delayed or incomplete outcomes.
+- Benign sequences resembling unstable behaviour.
 
-- Industrial maintenance.
-- Healthcare monitoring.
-- Agriculture.
-- Smart homes and assisted living.
-- Human activity research.
+Possible **experimental** outputs:
 
-**Primary evaluation questions**
-
-- Does contextual analysis improve event classification?
-- Can unnecessary alerts be reduced without increasing missed important events?
-- How does performance change when observations are incomplete or noisy?
-
-The objective is to evaluate event interpretation rather than assume that additional context necessarily improves it.
-
-### 5.2 Decision Stability and Behavioural Consistency
-
-**Research objective**
-
-Investigate whether contextual analysis of previous events and system responses can help identify unstable, repetitive or contradictory decision patterns.
-
-**Potential application areas**
-
-- AI agent monitoring.
-- Robotics.
-- Driver assistance and mobility.
-- Energy management.
-- Traffic operations.
-
-**Primary evaluation questions**
-
-- Can unnecessary decision reversals be reduced?
-- Does contextual analysis preserve responsiveness to legitimate changes?
-- Can repeated ineffective actions be identified?
-- What is the cost of additional decision delay?
-
-This direction is closely related to the decision-stability questions investigated through the broader CEPA research programme.
-
-### 5.3 Contextual Security and Anomaly Analysis
-
-**Research objective**
-
-Investigate whether relationships among events and historical context can support the identification of potentially significant activity patterns.
-
-**Potential application areas**
-
-- Cybersecurity event analysis.
-- AI agent activity monitoring.
-- Industrial system monitoring.
-- Automated system behaviour analysis.
-
-**Primary evaluation questions**
-
-- Can related event sequences provide information beyond isolated event rules?
-- Can benign activity resembling suspicious behaviour be distinguished more reliably?
-- How does contextual evaluation perform under missing, delayed or contradictory observations?
-- Does the approach provide measurable value over established contextual detection methods?
-
-Cybersecurity and anomaly detection are already areas of exploratory CEPA research.
-
-However, results obtained from synthetic scenarios must remain clearly distinguished from independently validated real-world detection performance.
-
----
-
-## 6. Research Scope and Limitations
-
-The cross-domain applications described in this document are potential research directions rather than completed CEPA implementations.
-
-Each domain introduces different requirements concerning:
-
-- Data availability and reliability.
-- Event definitions and temporal relationships.
-- Operational constraints.
-- Safety and regulatory obligations.
-- Privacy and consent.
-- Evaluation metrics.
-- Consequences of incorrect decisions.
-
-A successful experiment in one domain would not automatically establish effectiveness in another.
-
-### Minimum Research Requirements
-
-Each proposed application should include:
-
-1. **Defined research problem**  
-   A specific question that can be evaluated experimentally.
-
-2. **Documented event data**  
-   Suitable datasets with clearly described provenance and limitations.
-
-3. **Reproducible decision configuration**  
-   Sufficient documentation to understand and reproduce the evaluated behaviour without requiring disclosure of protected implementation details.
-
-4. **Relevant comparison methods**  
-   Baselines representing both simple rules and established contextual approaches.
-
-5. **Appropriate evaluation metrics**  
-   Measures reflecting the actual objectives and risks of the domain.
-
-6. **Independent evaluation where necessary**  
-   External scrutiny, specialist review or additional validation appropriate to the application.
-
-The long-term objective is to determine where contextual event pattern analysis provides measurable value, where it does not and under which conditions its use may be justified.
-
----
-
-## 7. Suggested Independent Evaluation
-
-A meaningful evaluation should compare CEPA against relevant alternatives under equivalent conditions.
-
-### 7.1 Comparison Approaches
-
-| Approach | Description |
+| Decision | Meaning |
 |---|---|
-| **Baseline A: Single-Signal Rules** | Decisions based on individual measurements or fixed thresholds. |
-| **Baseline B: Strong Contextual Baseline** | Multi-signal rules incorporating event history, hysteresis and cooldown logic. |
-| **Candidate C: CEPA Logic** | A documented CEPA decision configuration evaluated without disclosing protected implementation details. |
+| `ALLOW` | No intervention required |
+| `DELAY` | Temporarily defer the proposed action |
+| `REVIEW` | Flag the sequence for additional examination |
+| `BLOCK` | Prevent the action in the experimental environment |
 
-All three approaches should use:
+These labels do not establish an operational CEPA supervisory implementation.
 
-- Identical event streams.
-- Identical ground-truth labels.
-- Equivalent test conditions.
-- Consistent evaluation criteria.
-- Documented configuration parameters.
+**Metrics:** precision, recall, false-positive rate, missed unstable behaviour, response latency, unnecessary intervention frequency, and intervention cost.
 
-### 7.2 Test Conditions
+## 5. Priority Experiment II: Decision Oscillation Detection
 
-The evaluation should include both routine and difficult scenarios.
+### Hypothesis H2
 
-**Recommended conditions**
+Incorporating event history and recent intervention frequency may reduce unnecessary decision reversals without materially impairing responses to legitimate changes.
+
+### Experimental Design
+
+Evaluate a simulated controller under alternating noisy inputs, short spikes, sustained changes, contradictory observations, repeated triggering conditions, and rapid transitions. Compare the candidate configuration against both isolated-signal rules and a strong baseline using relevant hysteresis, history, and cooldown mechanisms.
+
+**Metrics:** reversals per scenario, unnecessary actions, missed required actions, response delay, and consistency under equivalent conditions.
+
+**Interpretation boundary:** Fewer reversals alone do not establish improvement. Legitimate changes must still produce appropriate actions within predefined response constraints.
+
+## 6. Priority Experiment III: Contextual Decision Validation
+
+### Hypothesis H3
+
+Relevant preceding event history may improve context-sensitive classification and decision consistency compared with evaluation of the latest measurement alone.
+
+### Experimental Design
+
+Construct paired scenarios with identical current observations but different preceding histories. Establish expected outcomes **independently of CEPA's predictions**. Evaluate whether the decisions:
+
+1. Reflect relevant historical differences.
+2. Agree with predefined reference criteria.
+3. Avoid unnecessary intervention.
+4. Respond appropriately to meaningful changes.
+5. Remain consistent across repeated equivalent scenarios.
+
+**Metrics:** context-sensitive accuracy, precision and recall where applicable, false-positive and false-negative rates, response latency, and agreement with reference outcomes.
+
+A difference in decisions is not itself an improvement; it must be justified by the scenario's independently defined criteria.
+
+## 7. Broader Research Themes
+
+### 7.1 Contextual Event Interpretation
+
+**Candidate domains:** industrial maintenance, healthcare monitoring, agriculture, smart homes, and human activity research.
+
+Research questions concern classification accuracy, unnecessary alerts versus missed important events, and robustness to incomplete or noisy observations.
+
+### 7.2 Decision Stability and Behavioural Consistency
+
+**Candidate domains:** AI agent monitoring, robotics, driver assistance, energy management, and traffic operations.
+
+Research questions concern unnecessary reversals, repeated ineffective actions, responsiveness to legitimate changes, and the cost of additional delay.
+
+### 7.3 Contextual Security and Anomaly Analysis
+
+**Candidate domains:** cybersecurity event analysis, AI agent activity monitoring, industrial monitoring, and automated-system behaviour analysis.
+
+Research questions concern the added value of event sequences, distinguishing benign lookalikes, and robustness to missing, delayed, or contradictory observations. Synthetic cybersecurity results must not be represented as validated real-world detection performance.
+
+## 8. Comparative Evaluation Methodology
+
+### 8.1 Comparison Approaches
+
+| Approach | Definition |
+|---|---|
+| **Baseline A: Single-Signal Rules** | Isolated measurements or fixed thresholds |
+| **Baseline B: Strong Contextual Baseline** | Multi-signal rules with event history, hysteresis, and cooldown logic |
+| **Candidate C: CEPA Logic** | Documented CEPA decision configuration |
+
+All approaches should use identical event streams, reference labels, equivalent test conditions, and consistent criteria. Relevant configuration parameters must be documented at a level sufficient for meaningful assessment, without necessarily disclosing protected implementation details.
+
+### 8.2 Test Conditions
 
 - Normal event sequences.
-- Noisy signals.
-- Missing observations.
-- Delayed events.
+- Noisy signals and short spikes.
+- Missing or delayed observations.
 - Benign lookalikes.
 - Sustained changes.
 - Contradictory inputs.
 - Repeated events.
 - Rapidly changing conditions.
 
-Where appropriate, the same scenarios should be evaluated repeatedly to examine consistency.
+### 8.3 Metrics
 
-### 7.3 Evaluation Metrics
+**Classification:** true positives (TP), false positives (FP), false negatives (FN), true negatives (TN), precision, recall, F1 score, and false-positive rate.
 
-**Classification performance**
+**Decision behaviour:** reversals per scenario, response delay, unnecessary interventions, missed required actions, and behavioural consistency.
 
-- True positives (TP).
-- False positives (FP).
-- False negatives (FN).
-- True negatives (TN).
-- Precision.
-- Recall.
-- F1 score.
-- False-alarm rate.
+For control scenarios, report the consequences of both unnecessary and missed actions. Evaluation criteria should reflect domain-specific risks rather than a single aggregate score.
 
-**Decision behaviour**
+### 8.4 Reproducibility and Validity
 
-- Decision reversals per scenario.
-- Response delay.
-- Unnecessary interventions.
-- Missed required actions.
-- Behavioural consistency.
+1. Define ground-truth criteria before evaluating candidate predictions.
+2. Separate configuration development or tuning data from final test data.
+3. Use repeated runs where stochastic variation is relevant.
+4. Report variability and appropriate uncertainty estimates.
+5. Examine sensitivity to parameter choices and scenario difficulty.
+6. Preserve dataset provenance, scenario definitions, and evaluation scripts or sufficient procedural descriptions.
+7. Avoid interpreting results on synthetic data as proof of real-world generalisation.
 
-For control-related scenarios, the evaluation should also consider the consequences of unnecessary actions and missed actions.
+A comparison against simple thresholds alone is insufficient to demonstrate additional value over established contextual methods.
 
-### 7.4 Evidence Classification
+## 9. Evidence Classification and Documentation
 
-| Evidence level | Description |
-|---|---|
-| **Concept** | A plausible application supported by a testable hypothesis. |
-| **Simulation** | Behaviour demonstrated using synthetic or replayed event data. |
-| **Prototype** | An implemented experimental system with documented inputs and outputs. |
-| **Independent Validation** | Reproducible evaluation against relevant baselines, with documented methods, data provenance and independent scrutiny. |
-| **Operational Deployment** | Use in a real environment with appropriate monitoring, safeguards and required approvals. |
-
-**Evidence boundary**
-
-A simulated decision or issued command must not be presented as confirmation that a physical device responded.
-
-Similarly, successful classification of synthetic events does not establish real-world effectiveness.
-
-### 7.5 Connection to Experimental Documentation
-
-As the research develops, individual experiments should be documented separately and linked to the relevant research questions in this knowledge-base entry.
-
-Where available, supporting materials should include:
-
-- Experimental objectives.
-- Dataset descriptions and provenance.
-- Scenario definitions.
-- Baseline configurations.
-- Evaluation metrics.
-- Recorded results.
-- Known limitations.
-- Reproducibility information.
-
-This approach allows readers to distinguish conceptual proposals from experimentally supported findings.
-
-**Research documentation should establish what was tested, what was observed and what remains unverified.**
-
----
-
-## 8. Novelty and Intellectual-Property Boundaries
-
-The central research question is not:
-
-> Has anyone previously analysed contextual event patterns in this domain?
-
-A more defensible question is:
-
-> **Does a precisely specified CEPA decision method achieve a measurable advantage over strong existing approaches under equivalent conditions?**
-
-Potential research contributions could include:
-
-- A distinctive decision policy.
-- An interpretable method of handling event history.
-- Decision-stability constraints.
-- Context-sensitive intervention policies.
-- A transferable evaluation methodology.
-
-These possibilities should not be described as novel without appropriate comparative research.
-
-### Intellectual-Property Scope
-
-This document describes research concepts, possible applications and evaluation principles.
-
-It does not disclose:
-
-- Protected CEPA source code.
-- Internal decision thresholds.
-- Proprietary implementation details.
-- Undisclosed system configurations.
-
-Public research documentation can describe experimental objectives, methods and observed results without revealing protected implementation details.
-
-The purpose is to support transparent evaluation while maintaining appropriate boundaries around proprietary technical work.
-
----
-
-## 9. Research Priorities
-
-The following priorities reflect practical opportunities for controlled experimentation rather than claims about commercial value or demonstrated effectiveness.
-
-| Priority | Research topic | Reason for prioritisation |
+| Evidence level | Definition | Appropriate interpretation |
 |---|---|---|
-| **1** | AI agent behaviour stability | Can be investigated using local event traces and simulated actions. |
-| **2** | Decision oscillation detection | Closely related to CEPA's existing decision-stability research questions. |
-| **3** | Contextual decision validation | Supports controlled comparisons using identical current signals and different event histories. |
-| **4** | Smart home and energy management | Offers measurable control trade-offs in non-critical simulation environments. |
-| **5** | Industrial maintenance | Provides opportunities for comparison but requires credible domain data and strong established baselines. |
+| **Concept** | Plausible application with a testable hypothesis | Research possibility, not demonstrated capability |
+| **Simulation** | Behaviour observed on synthetic or replayed events | Evidence limited to the tested scenarios |
+| **Prototype** | Implemented experimental system with documented inputs and outputs | Demonstrated experimental functionality, not operational readiness |
+| **Independent Validation** | Reproducible evaluation with documented methods, data provenance, relevant baselines, and independent scrutiny | Independently examined findings within defined conditions |
+| **Operational Deployment** | Real-environment use with monitoring, safeguards, and required approvals | Evidence of deployment, not universal effectiveness |
 
-### Recommended Research Sequence
+**Critical distinctions:**
 
-**Phase 1: Controlled simulations**
+- A simulated decision is not proof of an operational action.
+- A dispatched command is not proof that a physical device responded.
+- Correct synthetic classifications do not establish real-world detection performance.
+- A working implementation does not establish technical novelty.
 
-Investigate AI agent behaviour stability, decision oscillation and contextual decision validation using documented synthetic or replayed event streams.
+Each experiment should be linked separately and document its objective, hypothesis, dataset provenance, scenario definitions, baseline configurations, evaluated CEPA configuration, metrics, recorded results, limitations, and reproducibility information. Documentation must distinguish what was tested, what was observed, and what remains unverified.
 
-**Phase 2: Comparative evaluation**
+## 10. Technical Novelty and Intellectual-Property Boundaries
 
-Compare CEPA configurations against single-signal and strong contextual baselines using equivalent conditions.
+Context-aware processing, temporal event patterns, hysteresis, and adaptive decision rules are established research and engineering concepts. Applying contextual analysis in a new domain does not by itself establish a novel CEPA method.
 
-**Phase 3: Domain-specific investigation**
+A defensible novelty or performance claim requires:
 
-Explore additional applications where suitable data, evaluation methods and technical expertise are available.
+1. A focused review of relevant scientific literature and patents.
+2. A precise description of the method and claimed contribution.
+3. Comparisons against relevant established approaches, including strong contextual baselines.
+4. Reproducible evidence using documented data and evaluation procedures.
+5. Independent technical scrutiny where appropriate.
 
-**Phase 4: Independent validation**
+Potential contributions may concern a distinctive decision policy, interpretable use of history, decision-stability constraints, context-sensitive intervention policies, or a transferable evaluation methodology. None should be labelled novel without supporting comparison.
 
-Where experimental evidence justifies further investigation, pursue reproducible evaluation and appropriate external scrutiny.
+This public concept note does **not** disclose protected CEPA source code, internal thresholds, proprietary implementation details, or undisclosed system configurations. Public experimental reporting can document objectives, methods, observed behaviour, and limitations while preserving appropriate intellectual-property boundaries. Reproducibility requirements should be addressed explicitly rather than assumed to be satisfied by a high-level description.
 
-Healthcare, driving and other safety-critical applications should remain exploratory until specialist review, appropriate validation and necessary safeguards are established.
+## 11. Research Priorities and Proposed Sequence
 
-These phases represent a proposed research sequence, not completed project milestones.
+| Priority | Topic | Rationale |
+|---|---|---|
+| 1 | AI agent behaviour stability | Local traces and simulated actions support controlled testing |
+| 2 | Decision oscillation detection | Closely related to CEPA's existing stability questions |
+| 3 | Contextual decision validation | Allows paired scenarios with identical current signals |
+| 4 | Smart home and energy management | Measurable trade-offs in non-critical simulations |
+| 5 | Industrial maintenance | Useful comparisons, but credible domain data and strong baselines are required |
+
+**Phase I: Controlled simulation.** Develop documented synthetic or replayed scenarios for the three priority experiments.
+
+**Phase II: Comparative evaluation.** Test CEPA against single-signal and strong contextual baselines under equivalent conditions.
+
+**Phase III: Domain-specific investigation.** Extend research where appropriate data, methods, and specialist expertise exist.
+
+**Phase IV: Independent validation.** Seek reproducible external assessment when preliminary evidence justifies it.
+
+These phases are proposed research steps, not completed milestones.
+
+## 12. Limitations
+
+- **Generalisability:** Success in one domain does not establish transferability to another.
+- **Data quality:** Missing, delayed, inaccurate, or misordered observations may degrade decisions.
+- **Operational trade-offs:** Historical processing may add state-management complexity, computational cost, and latency.
+- **Experimental validity:** Synthetic scenarios may not capture operational variability.
+- **Comparative validity:** Improvement over weak rules does not imply improvement over strong contextual methods.
+- **Safety and ethics:** Privacy, consent, fairness, safety, and regulatory requirements vary by domain.
+- **Proprietary disclosure:** Protecting implementation details may limit independent reproducibility unless sufficient evaluation information is made available.
+
+## 13. Discussion
+
+The research significance of CEPA depends on a testable contribution rather than the breadth of its proposed applications. The three priority experiments offer complementary evidence: agent traces examine repetitive or inconsistent behaviour; oscillation scenarios expose stability-responsiveness trade-offs; and paired-history scenarios test whether historical differences justify different decisions.
+
+Interpretability should also be assessed separately from classification performance. A decision method might offer clearer explanations without higher detection accuracy; that would be a distinct, testable result rather than evidence of overall superiority.
+
+The immediate research priority is therefore a reproducible comparison of a documented CEPA configuration with a well-designed contextual baseline. Any observed improvement should be reported alongside failure cases, uncertainty, latency, and operational costs.
+
+## 14. Conclusion
+
+CEPA Logic is an exploratory proprietary framework for contextual event interpretation and decision-making developed through the AdBuster project. Its proposed cross-domain applications remain hypotheses, not validated capabilities.
+
+Future work should determine:
+
+1. Which problems benefit from contextual event-pattern analysis.
+2. Whether specific CEPA configurations provide measurable advantages over established methods.
+3. Under which conditions any advantage remains consistent.
+4. What limitations, costs, and failure modes emerge.
+5. Whether findings can be independently reproduced.
+
+**The scientific value of CEPA Logic should ultimately be judged by the quality, reproducibility, and explanatory strength of its evidence, not by the number of potential applications proposed.**
 
 ---
 
-## 10. Project Reference and Research Position
+## Project References
 
-- [CEPA Logic — Contextual Event Pattern Analysis](https://adbusterofficial.github.io/Adbuster--WinApp/labs/cepa/)
+- **CEPA Logic:** [Contextual Event Pattern Analysis](https://adbusterofficial.github.io/Adbuster--WinApp/labs/cepa/)
+- **AdBuster Project Website:** [Visit Website](https://adbusterofficial.github.io/AdBusterOfficial/)
+- **AdBuster GitHub Repository:** [View Repository](https://github.com/AdBusterOfficial/Adbuster--WinApp)
+- **AdBuster Research Documentation:** [View Documentation](https://adbusterofficial.github.io/Adbuster--WinApp/docs/)
 
-CEPA Logic originated through research and development associated with the AdBuster project.
+---
 
-The broader research programme investigates contextual event interpretation, decision stability and the potential value of event-history relationships in automated decision-making.
-
-Project documentation provides background on this research direction but does not independently establish novelty, effectiveness or superior performance in the additional domains discussed here.
-
-### Research Position
-
-**The cross-domain potential of CEPA Logic remains a collection of testable research hypotheses.**
-
-The objective is not to demonstrate that CEPA can be applied universally.
-
-Instead, the research seeks to determine:
-
-1. Which types of problems may benefit from contextual event-pattern analysis.
-2. Whether CEPA provides measurable advantages over relevant existing approaches.
-3. Under which conditions those advantages, if demonstrated, remain consistent.
-4. What limitations, trade-offs or failure conditions emerge during evaluation.
-5. Whether results can be reproduced independently.
-
-The next meaningful step is reproducible comparative experimentation, not a claim that cross-domain transferability, technical novelty or operational effectiveness has already been established.
-
-**CEPA Logic should ultimately be evaluated by the quality of its experimental evidence, not by the number of potential applications proposed.**
+*End of Research Concept Note*
 
 [← Back to Home](https://github.com/AdBusterOfficial/Adbuster--WinApp/wiki#-documentation)
