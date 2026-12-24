@@ -302,7 +302,7 @@ Future work should determine:
 ## Project References
 
 - **CEPA Logic:** [Contextual Event Pattern Analysis](https://adbusterofficial.github.io/Adbuster--WinApp/labs/cepa/)
-- **AdBuster Project Website:** [Visit Website](https://adbusterofficial.github.io/AdBusterOfficial/)
+- **AdBuster Project Website:** [Visit Website](https://adbusterofficial.github.io/Adbuster--WinApp/)
 - **AdBuster GitHub Repository:** [View Repository](https://github.com/AdBusterOfficial/Adbuster--WinApp)
 - **AdBuster Research Documentation:** [View Documentation](https://adbusterofficial.github.io/Adbuster--WinApp/docs/)
 
