@@ -513,4 +513,4 @@ The next meaningful step is reproducible comparative experimentation, not a clai
 
 **CEPA Logic should ultimately be evaluated by the quality of its experimental evidence, not by the number of potential applications proposed.**
 
-🔗 **Official Project Website:** [AdBuster / CEPA Logic](https://adbusterofficial.github.io/AdBusterOfficial/)
+🔗 **Official Project Website:** [AdBuster / CEPA Logic](https://adbusterofficial.github.io/Adbuster--WinApp/)
