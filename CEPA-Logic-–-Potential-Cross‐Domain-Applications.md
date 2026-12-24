@@ -489,6 +489,8 @@ These phases represent a proposed research sequence, not completed project miles
 
 ### CEPA Logic — Contextual Event Pattern Analysis
 
+🔗 **Official Project Website:** [AdBuster / CEPA Logic](https://adbusterofficial.github.io/AdBusterOfficial/)
+
 CEPA Logic originated through research and development associated with the AdBuster project.
 
 The broader research programme investigates contextual event interpretation, decision stability and the potential value of event-history relationships in automated decision-making.
